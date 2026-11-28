@@ -1,8 +1,67 @@
 {
   "schema_version": 1,
-  "referencia": "2026-11-16T19:01:00-03:00",
-  "atualizado_em": "2026-11-16T19:01:00-03:00",
+  "referencia": "2026-11-28T09:02:00-03:00",
+  "atualizado_em": "2026-11-28T09:02:00-03:00",
   "ofertas": [
+    {
+      "slug": "politriz-angular-the-black-tools-bpa1200",
+      "publish": true,
+      "item_id": "MLB29472755",
+      "oferta_id": "MLB5038372158",
+      "titulo": "Politriz Angular Automotiva 7\" 1200W Profissional The Black Tools BPA1200",
+      "titulo_curto": "Politriz Angular 7\" 1200W BPA1200",
+      "categoria": {
+        "slug": "ferramentas",
+        "rotulo": "Ferramentas"
+      },
+      "marca": "The Black Tools",
+      "veredito": "Politriz angular com fio de 1.200 W e disco de 7\" (180 mm) da The Black Tools: velocidade variável de 1.000 a 4.200 rpm, empunhadura Soft Grip e trava de uso contínuo; acompanha boina de polimento, punho auxiliar, chave Allen, 2 parafusos e manual — escolher 127V ou 220V no anúncio (não é bivolt).",
+      "capa": "assets/capas/politriz-angular-the-black-tools-bpa1200.jpg",
+      "capa_alt": "Capa do vídeo da politriz angular The Black Tools BPA1200 7 polegadas 1200W, com o preço de R$ 259,90",
+      "preco": {
+        "cartao": 259.9,
+        "pix": null,
+        "parcelas": null,
+        "de": 469.9,
+        "desconto_pct": 44,
+        "moeda": "BRL",
+        "fonte": "anuncio",
+        "price_checked_at": "2026-11-28T09:02:00-03:00",
+        "conferido_em": "2026-11-28T09:02:00-03:00"
+      },
+      "disponibilidade": "InStock",
+      "postado_em": "2026-11-28T09:59:00-03:00",
+      "atualizado_em": "2026-11-28T09:02:00-03:00",
+      "videos": {
+        "youtube": "https://youtube.com/shorts/jxOtekmz9jk",
+        "instagram": "https://www.instagram.com/grupotopofertas.br/reel/DgSUH_eonvv/",
+        "facebook": "https://www.facebook.com/reel/2167439347209334/",
+        "tiktok": "https://www.tiktok.com/@grupotopofertas/video/7713207781729275157"
+      },
+      "duracao_video_s": 26,
+      "link_afiliado": "https://meli.la/33EAnqE",
+      "ficha": [
+        "Potência de 1.200 W com disco de 7\" (180 mm) e modo rotativo",
+        "Velocidade variável de 1.000 a 4.200 rpm, empunhadura Soft Grip e trava de uso contínuo",
+        "Alimentação com fio — escolher 127V ou 220V no anúncio (não é bivolt)",
+        "Acompanha 1 boina de polimento, 1 punho auxiliar em D, 1 chave Allen, 2 parafusos e manual",
+        "Peso de 2 kg; indicada para carros e mármore (não indicada para madeira na ficha do anúncio)"
+      ],
+      "vendedor": "Loja oficial Ismafer Ferramentas",
+      "avaliacao": {
+        "nota": 4.8,
+        "opinioes": 10452
+      },
+      "historico_preco": [
+        {
+          "em": "2026-11-28T09:02:00-03:00",
+          "cartao": 259.9
+        }
+      ],
+      "conferido_por": "Ad Creative Director",
+      "capa_tem_preco": true,
+      "capa_preco": 259.9
+    },
     {
       "slug": "parafusadeira-furadeira-impacto-the-black-tools-tb-21px",
       "publish": true,

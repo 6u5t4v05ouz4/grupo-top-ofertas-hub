@@ -171,13 +171,15 @@ def carregar() -> dict:
         if "status" in o or "delta" in o:
             erros.append(f"{nome}: status/delta são calculados no build, não vêm do JSON")
         quando(o["postado_em"])
-        for canal, url in o.get("videos", {}).items():
-            if canal not in CANAIS:
-                erros.append(f"{nome}: canal desconhecido: {canal}")
-            if not str(url).startswith("https://"):
-                erros.append(f"{nome}: vídeo precisa ser https: {canal}")
-        if not o.get("videos"):
-            erros.append(f"{nome}: precisa de pelo menos um vídeo")
+        videos = o.get("videos")
+        if not isinstance(videos, dict):
+            erros.append(f"{nome}: videos precisa ser objeto")
+        else:
+            for canal, url in videos.items():
+                if canal not in CANAIS:
+                    erros.append(f"{nome}: canal desconhecido: {canal}")
+                if not str(url).startswith("https://"):
+                    erros.append(f"{nome}: vídeo precisa ser https: {canal}")
         preco = o.get("preco")
         if preco is not None:
             if not preco.get("price_checked_at"):
@@ -509,7 +511,7 @@ def painel_preco(oferta: dict, profundidade: int) -> str:
         </p>
         <div class="painel__linha"><span>Última leitura</span><span>—</span></div>
         <div class="painel__linha"><span>Publicado em</span><span>{esc(data(oferta["postado_em"]))}</span></div>
-        <div class="painel__linha"><span>Vídeo</span><span>{len(oferta["videos"])} canais</span></div>
+        <div class="painel__linha"><span>Vídeo</span><span>{f'{len(oferta["videos"])} canais' if oferta["videos"] else 'Em publicação'}</span></div>
         <a class="btn btn--primario" href="/ir/{esc(oferta["slug"])}/" target="_blank" rel="noopener noreferrer sponsored" {dados_afiliado(oferta, "ficha-sem-preco")}>
           Abrir anúncio no Mercado Livre
         </a>
@@ -606,7 +608,7 @@ def pagina_home(ofertas: list[dict], referencia: str) -> str:
         selos.append("Ficha do anúncio conferida")
     selos_html = "".join(f"<li>{s}</li>" for s in selos)
 
-    video_principal = destaque["videos"].get("youtube") or next(iter(destaque["videos"].values()))
+    video_principal = destaque["videos"].get("youtube") or next(iter(destaque["videos"].values()), None)
     if usar_capa(destaque):
         capa = rel(0, destaque["capa"])
         capa_alt = destaque["capa_alt"]
@@ -616,6 +618,20 @@ def pagina_home(ofertas: list[dict], referencia: str) -> str:
         capa_alt = ""
         classe_video = "video video--vazia"
         destaque = dict(destaque, capa=None)
+
+    if video_principal:
+        video_home_html = f"""<a class="{classe_video}" href="{esc(video_principal)}" target="_blank" rel="noopener noreferrer">
+        <img src="{capa}" alt="{esc(capa_alt)}" width="720" height="1280" />
+        <span class="video__play" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        </span>
+        <span class="video__legenda"><span>Vídeo{(' · ' + str(destaque['duracao_video_s']) + ' s') if destaque.get('duracao_video_s') else ''}</span><span>{esc(ROTULO_CANAL['youtube'] if 'youtube' in destaque['videos'] else 'Vídeo')}</span></span>
+      </a>"""
+    else:
+        video_home_html = f"""<a class="{classe_video}" href="{destaque["_url"]}index.html">
+        <img src="{capa}" alt="{esc(capa_alt)}" width="720" height="1280" />
+        <span class="video__legenda"><span>Oferta conferida</span><span>Ver ficha completa</span></span>
+      </a>"""
 
     # "Verificadas hoje" só aparece quando há outra oferta conferida além do destaque.
     if outras_dia:
@@ -695,13 +711,7 @@ def pagina_home(ofertas: list[dict], referencia: str) -> str:
         </div>
         <p class="aviso-afiliado">Link de afiliado: podemos receber comissão pela compra, sem custo adicional para você.</p>
       </div>
-      <a class="{classe_video}" href="{esc(video_principal)}" target="_blank" rel="noopener noreferrer">
-        <img src="{capa}" alt="{esc(capa_alt)}" width="720" height="1280" />
-        <span class="video__play" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-        </span>
-        <span class="video__legenda"><span>Vídeo{(' · ' + str(destaque['duracao_video_s']) + ' s') if destaque.get('duracao_video_s') else ''}</span><span>{esc(ROTULO_CANAL['youtube'] if 'youtube' in destaque['videos'] else 'Vídeo')}</span></span>
-      </a>
+      {video_home_html}
     </section>
 
     <div class="numeros" role="list" aria-label="Resumo do arquivo">
@@ -900,7 +910,7 @@ def pagina_oferta(oferta: dict, ofertas: list[dict], referencia: str) -> str:
     profundidade = 2
     estado = oferta["_estado"]
     preco = oferta["_preco"]
-    video_principal = oferta["videos"].get("youtube") or next(iter(oferta["videos"].values()))
+    video_principal = oferta["videos"].get("youtube") or next(iter(oferta["videos"].values()), None)
     canais = "".join(
         f'<li><a href="{esc(url)}" target="_blank" rel="noopener noreferrer">{esc(ROTULO_CANAL[c])} ↗</a></li>'
         for c, url in oferta["videos"].items()
@@ -988,7 +998,7 @@ def pagina_oferta(oferta: dict, ofertas: list[dict], referencia: str) -> str:
             else "https://schema.org/OutOfStock",
             "seller": {"@type": "Organization", "name": "Mercado Livre"},
         }
-    if capa:
+    if capa and video_principal:
         dados_estruturados["subjectOf"] = {
             "@type": "VideoObject",
             "name": f'Vídeo: {oferta["titulo_curto"]}',
@@ -1005,6 +1015,27 @@ def pagina_oferta(oferta: dict, ofertas: list[dict], referencia: str) -> str:
             {"@type": "ListItem", "position": 3, "name": oferta["titulo_curto"], "item": url_absoluta(oferta["_url"])},
         ],
     })
+
+    midia_oferta_html = (
+        f"""<a class="video video--ficha{' video--vazia' if not capa else ''}" href="{esc(video_principal)}" target="_blank" rel="noopener noreferrer">
+          {capa_html}
+          <span class="video__play" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          </span>
+          <span class="video__legenda"><span>Vídeo do produto</span><span>{esc(ROTULO_CANAL['youtube'] if 'youtube' in oferta['videos'] else 'Vídeo')}</span></span>
+        </a>
+        <ul class="canais-video" aria-label="Onde assistir ao vídeo">{canais}</ul>"""
+        if video_principal
+        else f"""<div class="video video--ficha{' video--vazia' if not capa else ''}">
+          {capa_html}
+          <span class="video__legenda"><span>Oferta conferida</span><span>Vídeo em publicação</span></span>
+        </div>"""
+    )
+    meta_video_html = (
+        f'<span>Vídeo em {len(oferta["videos"])} {"canal" if len(oferta["videos"]) == 1 else "canais"}</span>'
+        if oferta["videos"]
+        else "<span>Vídeo em publicação</span>"
+    )
 
     return f"""{head(
         f'{oferta["titulo_curto"]} — {estado["rotulo"]} | Grupo Top Ofertas',
@@ -1028,21 +1059,14 @@ def pagina_oferta(oferta: dict, ofertas: list[dict], referencia: str) -> str:
       <p class="ficha-topo__veredito">{esc(oferta["veredito"])}</p>
       <p class="ficha-topo__meta">
         <span>Publicado em {esc(data(oferta["postado_em"]))}</span>
-        <span>Vídeo em {len(oferta["videos"])} canais</span>
+        {meta_video_html}
         <span>{esc(estado["rotulo"])}</span>
       </p>
     </header>
 
     <div class="ficha">
       <div class="ficha__midia">
-        <a class="video video--ficha{' video--vazia' if not capa else ''}" href="{esc(video_principal)}" target="_blank" rel="noopener noreferrer">
-          {capa_html}
-          <span class="video__play" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-          </span>
-          <span class="video__legenda"><span>Vídeo do produto</span><span>{esc(ROTULO_CANAL['youtube'] if 'youtube' in oferta['videos'] else 'Vídeo')}</span></span>
-        </a>
-        <ul class="canais-video" aria-label="Onde assistir ao vídeo">{canais}</ul>
+        {midia_oferta_html}
         <p class="capa-fonte">{'Imagem: capa do vídeo publicado em ' + esc(data(oferta['postado_em'])) + '. Nenhuma foto do anúncio é usada no site.' if capa else 'A capa deste vídeo traz o preço do dia da gravação. Sem conferência atual, ela não é exibida — a página usa a marca no lugar.'}{(' O cartaz estampa o preço do dia da gravação, ' + money(oferta['capa_preco']) + '.') if (capa and oferta.get('capa_preco') is not None) else ''}</p>
       </div>
 
