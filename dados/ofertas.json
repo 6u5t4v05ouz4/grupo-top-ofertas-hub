@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "referencia": "2026-11-30T15:12:00-03:00",
-  "atualizado_em": "2026-11-30T15:12:00-03:00",
+  "referencia": "2026-11-30T18:34:19-03:00",
+  "atualizado_em": "2026-11-30T18:34:19-03:00",
   "ofertas": [
     {
       "slug": "serra-circular-bosch-gks150",
@@ -26,11 +26,11 @@
           "sem_juros": true
         },
         "de": 869.9,
-        "desconto_pct": 19,
+        "desconto_pct": 20,
         "moeda": "BRL",
         "fonte": "anuncio",
-        "price_checked_at": "2026-11-30T15:12:00-03:00",
-        "conferido_em": "2026-11-30T15:12:00-03:00"
+        "price_checked_at": "2026-11-30T18:34:19-03:00",
+        "conferido_em": "2026-11-30T18:34:19-03:00"
       },
       "disponibilidade": "InStock",
       "postado_em": "2026-11-30T15:12:00-03:00",
@@ -48,6 +48,10 @@
       "historico_preco": [
         {
           "em": "2026-11-30T15:12:00-03:00",
+          "cartao": 698.0
+        },
+        {
+          "em": "2026-11-30T18:34:19-03:00",
           "cartao": 698.0
         }
       ],
@@ -70,15 +74,15 @@
       "capa": "assets/capas/trena-nivel-laser.jpg",
       "capa_alt": "Capa do card de Trena Nível Laser com Régua. com o pre?o de R$ 29,73",
       "preco": {
-        "cartao": 29.73,
+        "cartao": 28.9,
         "pix": null,
         "parcelas": null,
-        "de": 51.99,
+        "de": 49.99,
         "desconto_pct": 42,
         "moeda": "BRL",
         "fonte": "anuncio",
-        "price_checked_at": "2026-11-30T15:11:00-03:00",
-        "conferido_em": "2026-11-30T15:11:00-03:00"
+        "price_checked_at": "2026-11-30T18:34:19-03:00",
+        "conferido_em": "2026-11-30T18:34:19-03:00"
       },
       "disponibilidade": "InStock",
       "postado_em": "2026-11-30T15:11:00-03:00",
@@ -96,6 +100,10 @@
         {
           "em": "2026-11-30T15:11:00-03:00",
           "cartao": 29.73
+        },
+        {
+          "em": "2026-11-30T18:34:19-03:00",
+          "cartao": 28.9
         }
       ],
       "conferido_por": "ML Scout",
@@ -119,13 +127,17 @@
       "preco": {
         "cartao": 632.0,
         "pix": null,
-        "parcelas": null,
+        "parcelas": {
+          "quantidade": 10,
+          "valor": 63.2,
+          "sem_juros": true
+        },
         "de": 1099.9,
-        "desconto_pct": 42,
+        "desconto_pct": 43,
         "moeda": "BRL",
         "fonte": "anuncio",
-        "price_checked_at": "2026-11-30T15:11:00-03:00",
-        "conferido_em": "2026-11-30T15:11:00-03:00"
+        "price_checked_at": "2026-11-30T18:34:19-03:00",
+        "conferido_em": "2026-11-30T18:34:19-03:00"
       },
       "disponibilidade": "InStock",
       "postado_em": "2026-11-30T15:11:00-03:00",
@@ -143,6 +155,10 @@
       "historico_preco": [
         {
           "em": "2026-11-30T15:11:00-03:00",
+          "cartao": 632.0
+        },
+        {
+          "em": "2026-11-30T18:34:19-03:00",
           "cartao": 632.0
         }
       ],
@@ -165,15 +181,15 @@
       "capa": "assets/capas/esmerilhadeira-tb-780w.jpg",
       "capa_alt": "Capa do card de Esmerilhadeira The Black Tools 780W. com o pre?o de R$ 134,90",
       "preco": {
-        "cartao": 134.9,
+        "cartao": 125.46,
         "pix": null,
         "parcelas": null,
         "de": 199.9,
-        "desconto_pct": 32,
+        "desconto_pct": 37,
         "moeda": "BRL",
         "fonte": "anuncio",
-        "price_checked_at": "2026-11-30T15:11:00-03:00",
-        "conferido_em": "2026-11-30T15:11:00-03:00"
+        "price_checked_at": "2026-11-30T18:34:19-03:00",
+        "conferido_em": "2026-11-30T18:34:19-03:00"
       },
       "disponibilidade": "InStock",
       "postado_em": "2026-11-30T15:11:00-03:00",
@@ -192,6 +208,10 @@
         {
           "em": "2026-11-30T15:11:00-03:00",
           "cartao": 134.9
+        },
+        {
+          "em": "2026-11-30T18:34:19-03:00",
+          "cartao": 125.46
         }
       ],
       "conferido_por": "ML Scout",
@@ -213,15 +233,15 @@
       "capa": "assets/capas/kit-nivel-laser-12-linhas.jpg",
       "capa_alt": "Capa do card de Kit Nível Laser 12 Linhas + Tripé. com o pre?o de R$ 214,82",
       "preco": {
-        "cartao": 214.82,
+        "cartao": 207.15,
         "pix": null,
         "parcelas": null,
-        "de": 346.49,
-        "desconto_pct": 38,
+        "de": 329.97,
+        "desconto_pct": 37,
         "moeda": "BRL",
         "fonte": "anuncio",
-        "price_checked_at": "2026-11-30T15:11:00-03:00",
-        "conferido_em": "2026-11-30T15:11:00-03:00"
+        "price_checked_at": "2026-11-30T18:34:19-03:00",
+        "conferido_em": "2026-11-30T18:34:19-03:00"
       },
       "disponibilidade": "InStock",
       "postado_em": "2026-11-30T15:11:00-03:00",
@@ -240,6 +260,10 @@
         {
           "em": "2026-11-30T15:11:00-03:00",
           "cartao": 214.82
+        },
+        {
+          "em": "2026-11-30T18:34:19-03:00",
+          "cartao": 207.15
         }
       ],
       "conferido_por": "ML Scout",
@@ -268,8 +292,8 @@
         "desconto_pct": 48,
         "moeda": "BRL",
         "fonte": "anuncio",
-        "price_checked_at": "2026-11-30T15:11:00-03:00",
-        "conferido_em": "2026-11-30T15:11:00-03:00"
+        "price_checked_at": "2026-11-30T18:34:19-03:00",
+        "conferido_em": "2026-11-30T18:34:19-03:00"
       },
       "disponibilidade": "InStock",
       "postado_em": "2026-11-30T15:11:00-03:00",
@@ -287,6 +311,10 @@
       "historico_preco": [
         {
           "em": "2026-11-30T15:11:00-03:00",
+          "cartao": 299.0
+        },
+        {
+          "em": "2026-11-30T18:34:19-03:00",
           "cartao": 299.0
         }
       ],
@@ -316,8 +344,8 @@
         "desconto_pct": 37,
         "moeda": "BRL",
         "fonte": "anuncio",
-        "price_checked_at": "2026-11-30T15:11:00-03:00",
-        "conferido_em": "2026-11-30T15:11:00-03:00"
+        "price_checked_at": "2026-11-30T18:34:19-03:00",
+        "conferido_em": "2026-11-30T18:34:19-03:00"
       },
       "disponibilidade": "InStock",
       "postado_em": "2026-11-30T15:11:00-03:00",
@@ -335,6 +363,10 @@
       "historico_preco": [
         {
           "em": "2026-11-30T15:11:00-03:00",
+          "cartao": 259.9
+        },
+        {
+          "em": "2026-11-30T18:34:19-03:00",
           "cartao": 259.9
         }
       ],
@@ -359,14 +391,18 @@
       "capa_alt": "Capa do vídeo da politriz angular The Black Tools BPA1200 7 polegadas 1200W, com o preço de R$ 259,90",
       "preco": {
         "cartao": 259.9,
-        "pix": null,
-        "parcelas": null,
+        "pix": 233.91,
+        "parcelas": {
+          "quantidade": 6,
+          "valor": 43.32,
+          "sem_juros": true
+        },
         "de": 469.9,
-        "desconto_pct": 44,
+        "desconto_pct": 45,
         "moeda": "BRL",
         "fonte": "anuncio",
-        "price_checked_at": "2026-11-28T09:02:00-03:00",
-        "conferido_em": "2026-11-28T09:02:00-03:00"
+        "price_checked_at": "2026-11-30T18:34:19-03:00",
+        "conferido_em": "2026-11-30T18:34:19-03:00"
       },
       "disponibilidade": "InStock",
       "postado_em": "2026-11-28T09:59:00-03:00",
@@ -395,9 +431,13 @@
         {
           "em": "2026-11-28T09:02:00-03:00",
           "cartao": 259.9
+        },
+        {
+          "em": "2026-11-30T18:34:19-03:00",
+          "cartao": 259.9
         }
       ],
-      "conferido_por": "Ad Creative Director",
+      "conferido_por": "ML Scout",
       "capa_tem_preco": true,
       "capa_preco": 259.9
     },
@@ -424,8 +464,8 @@
         "desconto_pct": 46,
         "moeda": "BRL",
         "fonte": "anuncio",
-        "price_checked_at": "2026-11-16T19:01:00-03:00",
-        "conferido_em": "2026-11-16T19:01:00-03:00"
+        "price_checked_at": "2026-11-30T18:34:19-03:00",
+        "conferido_em": "2026-11-30T18:34:19-03:00"
       },
       "disponibilidade": "InStock",
       "postado_em": "2026-11-16T08:58:00-03:00",
@@ -454,6 +494,10 @@
         {
           "em": "2026-11-16T19:01:00-03:00",
           "cartao": 139.9
+        },
+        {
+          "em": "2026-11-30T18:34:19-03:00",
+          "cartao": 139.9
         }
       ],
       "conferido_por": "ML Scout",
@@ -476,19 +520,15 @@
       "capa": "assets/capas/lavadora-alta-pressao-karcher-compacta-1500-psi.jpg",
       "capa_alt": "Capa do vídeo da lavadora Kärcher Compacta 1500 PSI, com o preço de R$ 299,00",
       "preco": {
-        "cartao": 359.0,
-        "pix": 323.1,
-        "parcelas": {
-          "quantidade": 7,
-          "valor": 51.29,
-          "sem_juros": true
-        },
-        "de": 513.7,
-        "desconto_pct": 37,
+        "cartao": 278.0,
+        "pix": null,
+        "parcelas": null,
+        "de": 680.9,
+        "desconto_pct": 59,
         "moeda": "BRL",
         "fonte": "anuncio",
-        "price_checked_at": "2026-11-16T18:34:41-03:00",
-        "conferido_em": "2026-11-16T18:34:41-03:00"
+        "price_checked_at": "2026-11-30T18:34:19-03:00",
+        "conferido_em": "2026-11-30T18:34:19-03:00"
       },
       "disponibilidade": "InStock",
       "postado_em": "2026-11-14T09:04:00-03:00",
@@ -525,6 +565,10 @@
           "em": "2026-11-16T18:34:41-03:00",
           "cartao": 359.0,
           "status": "conferencia_diaria"
+        },
+        {
+          "em": "2026-11-30T18:34:19-03:00",
+          "cartao": 278.0
         }
       ],
       "conferido_por": "ML Scout",
@@ -620,15 +664,15 @@
       "capa": "assets/capas/auxiliar-partida-compressor-4-em-1.jpg",
       "capa_alt": "Capa do vídeo do auxiliar de partida 4 em 1 da MidiaFone, com o preço de R$ 143,99 no Pix",
       "preco": {
-        "cartao": null,
-        "pix": 143.99,
+        "cartao": 159.99,
+        "pix": 147.19,
         "parcelas": null,
         "de": 390.0,
-        "desconto_pct": 63,
+        "desconto_pct": 59,
         "moeda": "BRL",
         "fonte": "anuncio",
-        "price_checked_at": "2026-11-16T18:34:41-03:00",
-        "conferido_em": "2026-11-16T18:34:41-03:00"
+        "price_checked_at": "2026-11-30T18:34:19-03:00",
+        "conferido_em": "2026-11-30T18:34:19-03:00"
       },
       "disponibilidade": "InStock",
       "postado_em": "2026-11-11T08:50:00-03:00",
@@ -686,6 +730,10 @@
           "em": "2026-11-16T18:34:41-03:00",
           "pix": 143.99,
           "status": "conferencia_diaria"
+        },
+        {
+          "em": "2026-11-30T18:34:19-03:00",
+          "cartao": 159.99
         }
       ],
       "conferido_por": "ML Scout"
@@ -716,7 +764,7 @@
         "price_checked_at": "2026-11-16T18:34:41-03:00",
         "conferido_em": "2026-11-16T18:34:41-03:00"
       },
-      "disponibilidade": "InStock",
+      "disponibilidade": "OutOfStock",
       "postado_em": "2026-11-09T08:39:00-03:00",
       "atualizado_em": "2026-11-09T19:02:00-03:00",
       "videos": {
@@ -1057,15 +1105,15 @@
       "capa": "assets/capas/maquininha-dragao-crowley.jpg",
       "capa_alt": "Capa do vídeo da maquininha Dragão Crowley",
       "preco": {
-        "cartao": null,
-        "pix": 20.61,
+        "cartao": 22.9,
+        "pix": null,
         "parcelas": null,
         "de": 34.9,
-        "desconto_pct": 40,
+        "desconto_pct": 34,
         "moeda": "BRL",
         "fonte": "anuncio",
-        "price_checked_at": "2026-11-16T18:34:41-03:00",
-        "conferido_em": "2026-11-16T18:34:41-03:00"
+        "price_checked_at": "2026-11-30T18:34:19-03:00",
+        "conferido_em": "2026-11-30T18:34:19-03:00"
       },
       "disponibilidade": "InStock",
       "postado_em": "2026-11-04T11:46:00-03:00",
@@ -1091,6 +1139,10 @@
           "em": "2026-11-16T18:34:41-03:00",
           "pix": 20.61,
           "status": "conferencia_diaria"
+        },
+        {
+          "em": "2026-11-30T18:34:19-03:00",
+          "cartao": 22.9
         }
       ],
       "conferido_por": "ML Scout"
@@ -1159,11 +1211,11 @@
         "pix": null,
         "parcelas": null,
         "de": 349.0,
-        "desconto_pct": 46,
+        "desconto_pct": 47,
         "moeda": "BRL",
         "fonte": "anuncio",
-        "price_checked_at": "2026-11-16T18:34:41-03:00",
-        "conferido_em": "2026-11-16T18:34:41-03:00"
+        "price_checked_at": "2026-11-30T18:34:19-03:00",
+        "conferido_em": "2026-11-30T18:34:19-03:00"
       },
       "disponibilidade": "InStock",
       "postado_em": "2026-11-13T08:37:00-03:00",
@@ -1204,6 +1256,10 @@
           "em": "2026-11-16T18:34:41-03:00",
           "cartao": 185.99,
           "status": "conferencia_diaria"
+        },
+        {
+          "em": "2026-11-30T18:34:19-03:00",
+          "cartao": 185.99
         }
       ],
       "conferido_por": "ML Scout",
