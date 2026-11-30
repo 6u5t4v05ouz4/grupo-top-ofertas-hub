@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "referencia": "2026-11-30T18:34:19-03:00",
-  "atualizado_em": "2026-11-30T18:34:19-03:00",
+  "referencia": "2026-11-30T19:36:00-03:00",
+  "atualizado_em": "2026-11-30T19:36:00-03:00",
   "ofertas": [
     {
       "slug": "serra-circular-bosch-gks150",
@@ -170,35 +170,36 @@
       "slug": "esmerilhadeira-tb-780w",
       "publish": true,
       "item_id": "MLB4728331937",
-      "titulo": "Esmerilhadeira The Black Tools 780W",
-      "titulo_curto": "Esmerilhadeira The Black Tools 780W",
+      "titulo": "Esmerilhadeira The Black Tools 780W 127V",
+      "titulo_curto": "Esmerilhadeira The Black Tools 780W 127V",
       "categoria": {
         "slug": "ferramentas",
         "rotulo": "Ferramentas"
       },
       "marca": "Esmerilhadeira",
-      "veredito": "Esmerilhadeira de entrada com 780 W, 4,8 de nota, mais de 10 mil vendidos e dois discos de corte na caixa.",
+      "veredito": "Esmerilhadeira de entrada com 780 W, 127 V, 4,8 de nota, mais de 10 mil vendidos e dois discos de corte na caixa.",
       "capa": "assets/capas/esmerilhadeira-tb-780w.jpg",
-      "capa_alt": "Capa do card de Esmerilhadeira The Black Tools 780W. com o pre?o de R$ 134,90",
+      "capa_alt": "Capa do card de Esmerilhadeira The Black Tools 780W 127V com o preço de R$ 136,90",
       "preco": {
-        "cartao": 125.46,
+        "cartao": 136.9,
         "pix": null,
         "parcelas": null,
-        "de": 199.9,
-        "desconto_pct": 37,
+        "de": 279.9,
+        "desconto_pct": 51,
         "moeda": "BRL",
         "fonte": "anuncio",
-        "price_checked_at": "2026-11-30T18:34:19-03:00",
-        "conferido_em": "2026-11-30T18:34:19-03:00"
+        "price_checked_at": "2026-11-30T19:36:00-03:00",
+        "conferido_em": "2026-11-30T19:36:00-03:00"
       },
       "disponibilidade": "InStock",
       "postado_em": "2026-11-30T15:11:00-03:00",
-      "atualizado_em": "2026-11-30T15:11:00-03:00",
+      "atualizado_em": "2026-11-30T19:36:00-03:00",
       "videos": {},
       "duracao_video_s": null,
       "link_afiliado": "https://meli.la/2zek9gz",
       "ficha": [
         "780 W",
+        "127 V",
         "Disco 115 mm",
         "11.000 rpm",
         "2 discos de corte",
@@ -212,11 +213,15 @@
         {
           "em": "2026-11-30T18:34:19-03:00",
           "cartao": 125.46
+        },
+        {
+          "em": "2026-11-30T19:36:00-03:00",
+          "cartao": 136.9
         }
       ],
-      "conferido_por": "ML Scout",
+      "conferido_por": "Publisher",
       "capa_tem_preco": true,
-      "capa_preco": 134.9
+      "capa_preco": 136.9
     },
     {
       "slug": "kit-nivel-laser-12-linhas",
