@@ -1,8 +1,347 @@
 {
   "schema_version": 1,
-  "referencia": "2026-11-28T09:02:00-03:00",
-  "atualizado_em": "2026-11-28T09:02:00-03:00",
+  "referencia": "2026-11-30T15:12:00-03:00",
+  "atualizado_em": "2026-11-30T15:12:00-03:00",
   "ofertas": [
+    {
+      "slug": "serra-circular-bosch-gks150",
+      "publish": true,
+      "item_id": "MLB5120716038",
+      "titulo": "Serra Circular Bosch GKS 150 184 mm",
+      "titulo_curto": "Serra Circular Bosch GKS 150 184 mm",
+      "categoria": {
+        "slug": "ferramentas",
+        "rotulo": "Ferramentas"
+      },
+      "marca": "Serra",
+      "veredito": "Serra circular Bosch com 4,8 de nota, mais de 16 mil opiniões e 10 parcelas sem juros que fecham o preço à vista.",
+      "capa": "assets/capas/serra-circular-bosch-gks150.jpg",
+      "capa_alt": "Capa do card de Serra Circular Bosch GKS 150 184 mm. com o pre?o de R$ 698,00",
+      "preco": {
+        "cartao": 698.0,
+        "pix": null,
+        "parcelas": {
+          "quantidade": 10,
+          "valor": 69.8,
+          "sem_juros": true
+        },
+        "de": 869.9,
+        "desconto_pct": 19,
+        "moeda": "BRL",
+        "fonte": "anuncio",
+        "price_checked_at": "2026-11-30T15:12:00-03:00",
+        "conferido_em": "2026-11-30T15:12:00-03:00"
+      },
+      "disponibilidade": "InStock",
+      "postado_em": "2026-11-30T15:12:00-03:00",
+      "atualizado_em": "2026-11-30T15:12:00-03:00",
+      "videos": {},
+      "duracao_video_s": null,
+      "link_afiliado": "https://meli.la/1XS2EqQ",
+      "ficha": [
+        "1.500 W",
+        "Disco de serra 184 mm",
+        "Até 6.000 rpm",
+        "Corte até 64 mm a 90°",
+        "10x de R$ 69,80 sem juros"
+      ],
+      "historico_preco": [
+        {
+          "em": "2026-11-30T15:12:00-03:00",
+          "cartao": 698.0
+        }
+      ],
+      "conferido_por": "ML Scout",
+      "capa_tem_preco": true,
+      "capa_preco": 698.0
+    },
+    {
+      "slug": "trena-nivel-laser",
+      "publish": true,
+      "item_id": "MLB6851434528",
+      "titulo": "Trena Nível Laser com Régua",
+      "titulo_curto": "Trena Nível Laser com Régua",
+      "categoria": {
+        "slug": "ferramentas",
+        "rotulo": "Ferramentas"
+      },
+      "marca": "Trena",
+      "veredito": "Opção econômica a R$ 29,73 com régua graduada, 4,6 de nota e mais de 3.900 opiniões.",
+      "capa": "assets/capas/trena-nivel-laser.jpg",
+      "capa_alt": "Capa do card de Trena Nível Laser com Régua. com o pre?o de R$ 29,73",
+      "preco": {
+        "cartao": 29.73,
+        "pix": null,
+        "parcelas": null,
+        "de": 51.99,
+        "desconto_pct": 42,
+        "moeda": "BRL",
+        "fonte": "anuncio",
+        "price_checked_at": "2026-11-30T15:11:00-03:00",
+        "conferido_em": "2026-11-30T15:11:00-03:00"
+      },
+      "disponibilidade": "InStock",
+      "postado_em": "2026-11-30T15:11:00-03:00",
+      "atualizado_em": "2026-11-30T15:11:00-03:00",
+      "videos": {},
+      "duracao_video_s": null,
+      "link_afiliado": "https://meli.la/1fkQVue",
+      "ficha": [
+        "Projeta 2 linhas",
+        "Régua graduada",
+        "Bolha de nível",
+        "Alcance da trena até 2,5 m"
+      ],
+      "historico_preco": [
+        {
+          "em": "2026-11-30T15:11:00-03:00",
+          "cartao": 29.73
+        }
+      ],
+      "conferido_por": "ML Scout",
+      "capa_tem_preco": true,
+      "capa_preco": 29.73
+    },
+    {
+      "slug": "lixadeira-btl750",
+      "publish": true,
+      "item_id": "MLB5140907886",
+      "titulo": "Lixadeira de Teto BTL750 750W",
+      "titulo_curto": "Lixadeira de Teto BTL750 750W",
+      "categoria": {
+        "slug": "ferramentas",
+        "rotulo": "Ferramentas"
+      },
+      "marca": "Lixadeira",
+      "veredito": "Lixadeira de teto com preço de R$ 632,00 e 10 parcelas sem juros que fecham o total; a página mostra mais de 6 mil opiniões.",
+      "capa": "assets/capas/lixadeira-btl750.jpg",
+      "capa_alt": "Capa do card de Lixadeira de Teto BTL750 750W. com o pre?o de R$ 632,00",
+      "preco": {
+        "cartao": 632.0,
+        "pix": null,
+        "parcelas": null,
+        "de": 1099.9,
+        "desconto_pct": 42,
+        "moeda": "BRL",
+        "fonte": "anuncio",
+        "price_checked_at": "2026-11-30T15:11:00-03:00",
+        "conferido_em": "2026-11-30T15:11:00-03:00"
+      },
+      "disponibilidade": "InStock",
+      "postado_em": "2026-11-30T15:11:00-03:00",
+      "atualizado_em": "2026-11-30T15:11:00-03:00",
+      "videos": {},
+      "duracao_video_s": null,
+      "link_afiliado": "https://meli.la/2g1Hgrd",
+      "ficha": [
+        "750 W",
+        "11.000 opm",
+        "Braço até 1,80 m",
+        "Luz LED",
+        "Saco coletor integrado"
+      ],
+      "historico_preco": [
+        {
+          "em": "2026-11-30T15:11:00-03:00",
+          "cartao": 632.0
+        }
+      ],
+      "conferido_por": "ML Scout",
+      "capa_tem_preco": true,
+      "capa_preco": 632.0
+    },
+    {
+      "slug": "esmerilhadeira-tb-780w",
+      "publish": true,
+      "item_id": "MLB4728331937",
+      "titulo": "Esmerilhadeira The Black Tools 780W",
+      "titulo_curto": "Esmerilhadeira The Black Tools 780W",
+      "categoria": {
+        "slug": "ferramentas",
+        "rotulo": "Ferramentas"
+      },
+      "marca": "Esmerilhadeira",
+      "veredito": "Esmerilhadeira de entrada com 780 W, 4,8 de nota, mais de 10 mil vendidos e dois discos de corte na caixa.",
+      "capa": "assets/capas/esmerilhadeira-tb-780w.jpg",
+      "capa_alt": "Capa do card de Esmerilhadeira The Black Tools 780W. com o pre?o de R$ 134,90",
+      "preco": {
+        "cartao": 134.9,
+        "pix": null,
+        "parcelas": null,
+        "de": 199.9,
+        "desconto_pct": 32,
+        "moeda": "BRL",
+        "fonte": "anuncio",
+        "price_checked_at": "2026-11-30T15:11:00-03:00",
+        "conferido_em": "2026-11-30T15:11:00-03:00"
+      },
+      "disponibilidade": "InStock",
+      "postado_em": "2026-11-30T15:11:00-03:00",
+      "atualizado_em": "2026-11-30T15:11:00-03:00",
+      "videos": {},
+      "duracao_video_s": null,
+      "link_afiliado": "https://meli.la/2zek9gz",
+      "ficha": [
+        "780 W",
+        "Disco 115 mm",
+        "11.000 rpm",
+        "2 discos de corte",
+        "1 chave e 1 manual"
+      ],
+      "historico_preco": [
+        {
+          "em": "2026-11-30T15:11:00-03:00",
+          "cartao": 134.9
+        }
+      ],
+      "conferido_por": "ML Scout",
+      "capa_tem_preco": true,
+      "capa_preco": 134.9
+    },
+    {
+      "slug": "kit-nivel-laser-12-linhas",
+      "publish": true,
+      "item_id": "MLB5235590404",
+      "titulo": "Kit Nível Laser 12 Linhas + Tripé",
+      "titulo_curto": "Kit Nível Laser 12 Linhas + Tripé",
+      "categoria": {
+        "slug": "ferramentas",
+        "rotulo": "Ferramentas"
+      },
+      "marca": "Kit",
+      "veredito": "Kit de nível laser verde com 12 linhas, autonivelamento e nota 4,8; o anúncio lista suporte e tripé.",
+      "capa": "assets/capas/kit-nivel-laser-12-linhas.jpg",
+      "capa_alt": "Capa do card de Kit Nível Laser 12 Linhas + Tripé. com o pre?o de R$ 214,82",
+      "preco": {
+        "cartao": 214.82,
+        "pix": null,
+        "parcelas": null,
+        "de": 346.49,
+        "desconto_pct": 38,
+        "moeda": "BRL",
+        "fonte": "anuncio",
+        "price_checked_at": "2026-11-30T15:11:00-03:00",
+        "conferido_em": "2026-11-30T15:11:00-03:00"
+      },
+      "disponibilidade": "InStock",
+      "postado_em": "2026-11-30T15:11:00-03:00",
+      "atualizado_em": "2026-11-30T15:11:00-03:00",
+      "videos": {},
+      "duracao_video_s": null,
+      "link_afiliado": "https://meli.la/2zPRibc",
+      "ficha": [
+        "12 linhas verdes",
+        "Autonivelante",
+        "Alcance informado de até 30 m",
+        "Bateria recarregável",
+        "Anúncio lista suporte e tripé"
+      ],
+      "historico_preco": [
+        {
+          "em": "2026-11-30T15:11:00-03:00",
+          "cartao": 214.82
+        }
+      ],
+      "conferido_por": "ML Scout",
+      "capa_tem_preco": true,
+      "capa_preco": 214.82
+    },
+    {
+      "slug": "lavadora-wap-wl1800",
+      "publish": true,
+      "item_id": "MLB5599132594",
+      "titulo": "Lavadora WAP WL 1800 1500 PSI",
+      "titulo_curto": "Lavadora WAP WL 1800 1500 PSI",
+      "categoria": {
+        "slug": "ferramentas",
+        "rotulo": "Ferramentas"
+      },
+      "marca": "Lavadora",
+      "veredito": "Lavadora compacta com 1.500 PSI, vazão de 360 L/h e mais de 27 mil opiniões.",
+      "capa": "assets/capas/lavadora-wap-wl1800.jpg",
+      "capa_alt": "Capa do card de Lavadora WAP WL 1800 1500 PSI. com o pre?o de R$ 299,00",
+      "preco": {
+        "cartao": 299.0,
+        "pix": null,
+        "parcelas": null,
+        "de": 575.0,
+        "desconto_pct": 48,
+        "moeda": "BRL",
+        "fonte": "anuncio",
+        "price_checked_at": "2026-11-30T15:11:00-03:00",
+        "conferido_em": "2026-11-30T15:11:00-03:00"
+      },
+      "disponibilidade": "InStock",
+      "postado_em": "2026-11-30T15:11:00-03:00",
+      "atualizado_em": "2026-11-30T15:11:00-03:00",
+      "videos": {},
+      "duracao_video_s": null,
+      "link_afiliado": "https://meli.la/1YyyQM9",
+      "ficha": [
+        "1.400 W",
+        "1.500 PSI (103,4 bar)",
+        "360 L/h",
+        "Mangueira de 3 m",
+        "Bico regulável e engate rápido"
+      ],
+      "historico_preco": [
+        {
+          "em": "2026-11-30T15:11:00-03:00",
+          "cartao": 299.0
+        }
+      ],
+      "conferido_por": "ML Scout",
+      "capa_tem_preco": true,
+      "capa_preco": 299.0
+    },
+    {
+      "slug": "esmerilhadeira-bosch-gws700",
+      "publish": true,
+      "item_id": "MLB4489955434",
+      "titulo": "Esmerilhadeira Bosch GWS 700 710W",
+      "titulo_curto": "Esmerilhadeira Bosch GWS 700 710W",
+      "categoria": {
+        "slug": "ferramentas",
+        "rotulo": "Ferramentas"
+      },
+      "marca": "Esmerilhadeira",
+      "veredito": "Esmerilhadeira Bosch compacta com 4,9 de nota e mais de 46 mil opiniões; lembre que o disco de corte não acompanha a caixa.",
+      "capa": "assets/capas/esmerilhadeira-bosch-gws700.jpg",
+      "capa_alt": "Capa do card de Esmerilhadeira Bosch GWS 700 710W. com o pre?o de R$ 259,90",
+      "preco": {
+        "cartao": 259.9,
+        "pix": null,
+        "parcelas": null,
+        "de": 413.5,
+        "desconto_pct": 37,
+        "moeda": "BRL",
+        "fonte": "anuncio",
+        "price_checked_at": "2026-11-30T15:11:00-03:00",
+        "conferido_em": "2026-11-30T15:11:00-03:00"
+      },
+      "disponibilidade": "InStock",
+      "postado_em": "2026-11-30T15:11:00-03:00",
+      "atualizado_em": "2026-11-30T15:11:00-03:00",
+      "videos": {},
+      "duracao_video_s": null,
+      "link_afiliado": "https://meli.la/2Wm3wUz",
+      "ficha": [
+        "710 W",
+        "Disco 115 mm",
+        "Até 12.000 rpm",
+        "60 Hz",
+        "Cabo de 2 m; disco não incluso"
+      ],
+      "historico_preco": [
+        {
+          "em": "2026-11-30T15:11:00-03:00",
+          "cartao": 259.9
+        }
+      ],
+      "conferido_por": "ML Scout",
+      "capa_tem_preco": true,
+      "capa_preco": 259.9
+    },
     {
       "slug": "politriz-angular-the-black-tools-bpa1200",
       "publish": true,
