@@ -1,8 +1,441 @@
 {
   "schema_version": 1,
-  "referencia": "2026-11-30T21:23:00-03:00",
-  "atualizado_em": "2026-11-30T21:23:00-03:00",
+  "referencia": "2026-12-01T10:56:00-03:00",
+  "atualizado_em": "2026-12-01T10:56:00-03:00",
   "ofertas": [
+    {
+      "slug": "serra-circular-makita-hs7010",
+      "publish": true,
+      "item_id": "MLB7580305092",
+      "titulo": "Serra Circular Makita HS7010 1600W",
+      "titulo_curto": "Serra Circular Makita HS7010 1600W",
+      "categoria": {
+        "slug": "ferramentas",
+        "rotulo": "Ferramentas"
+      },
+      "marca": "Makita",
+      "veredito": "Serra Makita com 4,9 de nota, mais de dez mil vendas e guia lateral incluída.",
+      "capa": "assets/capas/serra-circular-makita-hs7010.jpg",
+      "capa_alt": "Capa do card de Serra Circular Makita HS7010 1600W com o preço de R$ 599,00",
+      "preco": {
+        "cartao": 599.0,
+        "pix": 551.08,
+        "parcelas": null,
+        "de": 822.12,
+        "desconto_pct": 27,
+        "moeda": "BRL",
+        "fonte": "anuncio",
+        "price_checked_at": "2026-12-01T10:56:00-03:00",
+        "conferido_em": "2026-12-01T10:56:00-03:00"
+      },
+      "disponibilidade": "InStock",
+      "postado_em": "2026-12-01T10:56:00-03:00",
+      "atualizado_em": "2026-12-01T10:56:00-03:00",
+      "videos": {},
+      "duracao_video_s": null,
+      "link_afiliado": "https://meli.la/31uCeT5",
+      "ficha": [
+        "1.600 W",
+        "disco 185 mm",
+        "5.500 rpm",
+        "corte 65 mm a 90°",
+        "disco e guia lateral inclusos"
+      ],
+      "historico_preco": [
+        {
+          "em": "2026-12-01T10:56:00-03:00",
+          "cartao": 599.0
+        }
+      ],
+      "conferido_por": "Dev Fullstack",
+      "capa_tem_preco": true,
+      "capa_preco": 599.0,
+      "avaliacao": {
+        "nota": 4.9,
+        "opinioes": 10284
+      },
+      "vendedor": "Palácio das Ferramentas"
+    },
+    {
+      "slug": "solda-desoon-3em1-120a",
+      "publish": true,
+      "item_id": "MLB7383208150",
+      "titulo": "Máquina de Solda DESOON 3 em 1 120A 220 V",
+      "titulo_curto": "Máquina de Solda DESOON 3 em 1 120A 220 V",
+      "categoria": {
+        "slug": "ferramentas",
+        "rotulo": "Ferramentas"
+      },
+      "marca": "DESOON",
+      "veredito": "Inversora DESOON multiprocesso com nota 4,8 e opção de 220 V por R$ 439,00.",
+      "capa": "assets/capas/solda-desoon-3em1-120a.jpg",
+      "capa_alt": "Capa do card de Máquina de Solda DESOON 3 em 1 120A 220 V com o preço de R$ 439,00",
+      "preco": {
+        "cartao": 439.0,
+        "pix": 381.93,
+        "parcelas": null,
+        "de": 509.0,
+        "desconto_pct": 14,
+        "moeda": "BRL",
+        "fonte": "anuncio",
+        "price_checked_at": "2026-12-01T10:56:00-03:00",
+        "conferido_em": "2026-12-01T10:56:00-03:00"
+      },
+      "disponibilidade": "InStock",
+      "postado_em": "2026-12-01T10:56:00-03:00",
+      "atualizado_em": "2026-12-01T10:56:00-03:00",
+      "videos": {},
+      "duracao_video_s": null,
+      "link_afiliado": "https://meli.la/1aQjBBM",
+      "ficha": [
+        "220 V",
+        "MIG sem gás",
+        "MMA até eletrodo 3,2 mm",
+        "TIG Lift (tocha TIG não incluída)",
+        "corrente ajustável até 120 A",
+        "máscara e arame inclusos"
+      ],
+      "historico_preco": [
+        {
+          "em": "2026-12-01T10:56:00-03:00",
+          "cartao": 439.0
+        }
+      ],
+      "conferido_por": "Dev Fullstack",
+      "capa_tem_preco": true,
+      "capa_preco": 439.0,
+      "avaliacao": {
+        "nota": 4.8,
+        "opinioes": 1664
+      },
+      "vendedor": "DEKOPROLTDA"
+    },
+    {
+      "slug": "parafusadeira-tb-21v-136pecas",
+      "publish": true,
+      "item_id": "MLB5138994919",
+      "titulo": "Parafusadeira The Black Tools 21V 136 peças",
+      "titulo_curto": "Parafusadeira The Black Tools 21V 136 peças",
+      "categoria": {
+        "slug": "ferramentas",
+        "rotulo": "Ferramentas"
+      },
+      "marca": "The Black Tools",
+      "veredito": "Kit The Black Tools com duas baterias, maleta de 136 peças e seis parcelas que fecham o preço à vista.",
+      "capa": "assets/capas/parafusadeira-tb-21v-136pecas.jpg",
+      "capa_alt": "Capa do card de Parafusadeira The Black Tools 21V 136 peças com o preço de R$ 274,90",
+      "preco": {
+        "cartao": 274.9,
+        "pix": null,
+        "parcelas": {
+          "quantidade": 6,
+          "valor": 45.82,
+          "sem_juros": true
+        },
+        "de": 559.9,
+        "desconto_pct": 50,
+        "moeda": "BRL",
+        "fonte": "anuncio",
+        "price_checked_at": "2026-12-01T10:56:00-03:00",
+        "conferido_em": "2026-12-01T10:56:00-03:00"
+      },
+      "disponibilidade": "InStock",
+      "postado_em": "2026-12-01T10:56:00-03:00",
+      "atualizado_em": "2026-12-01T10:56:00-03:00",
+      "videos": {},
+      "duracao_video_s": null,
+      "link_afiliado": "https://meli.la/2FXBkZh",
+      "ficha": [
+        "bateria de 21 V",
+        "2 baterias inclusas",
+        "carregador bivolt",
+        "maleta com 136 peças",
+        "brocas, bits e soquetes"
+      ],
+      "historico_preco": [
+        {
+          "em": "2026-12-01T10:56:00-03:00",
+          "cartao": 274.9
+        }
+      ],
+      "conferido_por": "Dev Fullstack",
+      "capa_tem_preco": true,
+      "capa_preco": 274.9,
+      "avaliacao": {
+        "nota": 4.9,
+        "opinioes": 720
+      },
+      "vendedor": "Ismafer Ferramentas"
+    },
+    {
+      "slug": "lavadora-wap-wl4000",
+      "publish": true,
+      "item_id": "MLB6148263832",
+      "titulo": "Lavadora WAP WL 4000 127 V",
+      "titulo_curto": "Lavadora WAP WL 4000 127 V",
+      "categoria": {
+        "slug": "ferramentas",
+        "rotulo": "Ferramentas"
+      },
+      "marca": "WAP",
+      "veredito": "Lavadora WAP 127 V: R$ 951,90 em outros meios. Vendedor: 2Eletro.",
+      "capa": "assets/capas/lavadora-wap-wl4000.jpg",
+      "capa_alt": "Capa do card de Lavadora WAP WL 4000 127 V com o preço de R$ 951,90",
+      "preco": {
+        "cartao": 951.9,
+        "pix": 828.15,
+        "parcelas": null,
+        "de": null,
+        "desconto_pct": null,
+        "moeda": "BRL",
+        "fonte": "anuncio",
+        "price_checked_at": "2026-12-01T10:56:00-03:00",
+        "conferido_em": "2026-12-01T10:56:00-03:00"
+      },
+      "disponibilidade": "InStock",
+      "postado_em": "2026-12-01T10:56:00-03:00",
+      "atualizado_em": "2026-12-01T10:56:00-03:00",
+      "videos": {},
+      "duracao_video_s": null,
+      "link_afiliado": "https://meli.la/2mzKPYJ",
+      "ficha": [
+        "127 V",
+        "2.000 W",
+        "1.950 PSI",
+        "420 L/h",
+        "mangueira 4 m",
+        "R$ 951,90 em outros meios (R$ 828,15 no Pix)"
+      ],
+      "historico_preco": [
+        {
+          "em": "2026-12-01T10:56:00-03:00",
+          "cartao": 951.9
+        }
+      ],
+      "conferido_por": "Dev Fullstack",
+      "capa_tem_preco": true,
+      "capa_preco": 951.9,
+      "avaliacao": {
+        "nota": 4.9,
+        "opinioes": 2196
+      },
+      "vendedor": "2Eletro"
+    },
+    {
+      "slug": "caixa-ferramentas-ttk110",
+      "publish": true,
+      "item_id": "MLB4347237405",
+      "titulo": "Caixa de Ferramentas TTK110 110 peças",
+      "titulo_curto": "Caixa de Ferramentas TTK110 110 peças",
+      "categoria": {
+        "slug": "ferramentas",
+        "rotulo": "Ferramentas"
+      },
+      "marca": "The Black Tools",
+      "veredito": "Maleta The Black Tools com 110 peças e sete parcelas sem juros que fecham o total à vista.",
+      "capa": "assets/capas/caixa-ferramentas-ttk110.jpg",
+      "capa_alt": "Capa do card de Caixa de Ferramentas TTK110 110 peças com o preço de R$ 399,90",
+      "preco": {
+        "cartao": 399.9,
+        "pix": null,
+        "parcelas": {
+          "quantidade": 7,
+          "valor": 57.13,
+          "sem_juros": true
+        },
+        "de": 599.9,
+        "desconto_pct": 33,
+        "moeda": "BRL",
+        "fonte": "anuncio",
+        "price_checked_at": "2026-12-01T10:56:00-03:00",
+        "conferido_em": "2026-12-01T10:56:00-03:00"
+      },
+      "disponibilidade": "InStock",
+      "postado_em": "2026-12-01T10:56:00-03:00",
+      "atualizado_em": "2026-12-01T10:56:00-03:00",
+      "videos": {},
+      "duracao_video_s": null,
+      "link_afiliado": "https://meli.la/1SY9q1d",
+      "ficha": [
+        "110 peças",
+        "aço cromo vanádio",
+        "soquetes 1/4 e 1/2 pol.",
+        "chaves combinadas de 8 a 19 mm",
+        "maleta rígida"
+      ],
+      "historico_preco": [
+        {
+          "em": "2026-12-01T10:56:00-03:00",
+          "cartao": 399.9
+        }
+      ],
+      "conferido_por": "Dev Fullstack",
+      "capa_tem_preco": true,
+      "capa_preco": 399.9,
+      "avaliacao": {
+        "nota": 4.8,
+        "opinioes": 1797
+      },
+      "vendedor": "The Black Tools"
+    },
+    {
+      "slug": "furadeira-bosch-gsb450",
+      "publish": true,
+      "item_id": "MLB4221905591",
+      "titulo": "Furadeira Bosch GSB 450 RE 450W",
+      "titulo_curto": "Furadeira Bosch GSB 450 RE 450W",
+      "categoria": {
+        "slug": "ferramentas",
+        "rotulo": "Ferramentas"
+      },
+      "marca": "Bosch",
+      "veredito": "Furadeira Bosch de impacto com 4,9 de nota, mais de onze mil avaliações e duas opções de voltagem.",
+      "capa": "assets/capas/furadeira-bosch-gsb450.jpg",
+      "capa_alt": "Capa do card de Furadeira Bosch GSB 450 RE 450W com o preço de R$ 329,90",
+      "preco": {
+        "cartao": 329.9,
+        "pix": null,
+        "parcelas": null,
+        "de": 492.74,
+        "desconto_pct": 33,
+        "moeda": "BRL",
+        "fonte": "anuncio",
+        "price_checked_at": "2026-12-01T10:56:00-03:00",
+        "conferido_em": "2026-12-01T10:56:00-03:00"
+      },
+      "disponibilidade": "InStock",
+      "postado_em": "2026-12-01T10:56:00-03:00",
+      "atualizado_em": "2026-12-01T10:56:00-03:00",
+      "videos": {},
+      "duracao_video_s": null,
+      "link_afiliado": "https://meli.la/1SWDgsw",
+      "ficha": [
+        "450 W",
+        "mandril de 10 mm",
+        "função impacto",
+        "punho auxiliar",
+        "brocas e buchas inclusas"
+      ],
+      "historico_preco": [
+        {
+          "em": "2026-12-01T10:56:00-03:00",
+          "cartao": 329.9
+        }
+      ],
+      "conferido_por": "Dev Fullstack",
+      "capa_tem_preco": true,
+      "capa_preco": 329.9,
+      "avaliacao": {
+        "nota": 4.9,
+        "opinioes": 11407
+      },
+      "vendedor": "Ismafer Ferramentas"
+    },
+    {
+      "slug": "nivel-laser-warshark-16linhas",
+      "publish": true,
+      "item_id": "MLB7466143280",
+      "titulo": "Nível Laser War Shark 16 linhas",
+      "titulo_curto": "Nível Laser War Shark 16 linhas",
+      "categoria": {
+        "slug": "ferramentas",
+        "rotulo": "Ferramentas"
+      },
+      "marca": "War Shark",
+      "veredito": "Nível laser verde com 16 linhas, kit com duas baterias e tripé de 1,2 m.",
+      "capa": "assets/capas/nivel-laser-warshark-16linhas.jpg",
+      "capa_alt": "Capa do card de Nível Laser War Shark 16 linhas com o preço de R$ 259,00",
+      "preco": {
+        "cartao": 259.0,
+        "pix": null,
+        "parcelas": null,
+        "de": 500.0,
+        "desconto_pct": 48,
+        "moeda": "BRL",
+        "fonte": "anuncio",
+        "price_checked_at": "2026-12-01T10:56:00-03:00",
+        "conferido_em": "2026-12-01T10:56:00-03:00"
+      },
+      "disponibilidade": "InStock",
+      "postado_em": "2026-12-01T10:56:00-03:00",
+      "atualizado_em": "2026-12-01T10:56:00-03:00",
+      "videos": {},
+      "duracao_video_s": null,
+      "link_afiliado": "https://meli.la/25s8ztL",
+      "ficha": [
+        "16 linhas verdes",
+        "autonivelante",
+        "alcance até 40 m",
+        "2 baterias inclusas",
+        "tripé de 1,2 m"
+      ],
+      "historico_preco": [
+        {
+          "em": "2026-12-01T10:56:00-03:00",
+          "cartao": 259.0
+        }
+      ],
+      "conferido_por": "Dev Fullstack",
+      "capa_tem_preco": true,
+      "capa_preco": 259.0,
+      "avaliacao": {
+        "nota": 4.9,
+        "opinioes": 3707
+      },
+      "vendedor": "War Shark"
+    },
+    {
+      "slug": "compressor-evald-12hp",
+      "publish": true,
+      "item_id": "MLB7447715916",
+      "titulo": "Compressor Evald 1/2 HP 350W Bivolt",
+      "titulo_curto": "Compressor Evald 1/2 HP 350W Bivolt",
+      "categoria": {
+        "slug": "ferramentas",
+        "rotulo": "Ferramentas"
+      },
+      "marca": "Evald",
+      "veredito": "Compressor Evald bivolt de 1/2 HP, com nota 4,7 e mais de cinco mil vendas.",
+      "capa": "assets/capas/compressor-evald-12hp.jpg",
+      "capa_alt": "Capa do card de Compressor Evald 1/2 HP 350W Bivolt com o preço de R$ 434,90",
+      "preco": {
+        "cartao": 434.9,
+        "pix": null,
+        "parcelas": null,
+        "de": 662.38,
+        "desconto_pct": 34,
+        "moeda": "BRL",
+        "fonte": "anuncio",
+        "price_checked_at": "2026-12-01T10:56:00-03:00",
+        "conferido_em": "2026-12-01T10:56:00-03:00"
+      },
+      "disponibilidade": "InStock",
+      "postado_em": "2026-12-01T10:56:00-03:00",
+      "atualizado_em": "2026-12-01T10:56:00-03:00",
+      "videos": {},
+      "duracao_video_s": null,
+      "link_afiliado": "https://meli.la/24P9Tx2",
+      "ficha": [
+        "1/2 HP",
+        "350 W",
+        "40 PSI",
+        "127/220 V bivolt"
+      ],
+      "historico_preco": [
+        {
+          "em": "2026-12-01T10:56:00-03:00",
+          "cartao": 434.9
+        }
+      ],
+      "conferido_por": "Dev Fullstack",
+      "capa_tem_preco": true,
+      "capa_preco": 434.9,
+      "avaliacao": {
+        "nota": 4.7,
+        "opinioes": 1387
+      },
+      "vendedor": "EVALD"
+    },
     {
       "slug": "serra-circular-bosch-gks150",
       "publish": true,
