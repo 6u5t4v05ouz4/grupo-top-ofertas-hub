@@ -178,23 +178,23 @@
         "rotulo": "Ferramentas"
       },
       "marca": "WAP",
-      "veredito": "Lavadora WAP 127 V: R$ 951,90 em outros meios. Vendedor: 2Eletro.",
+      "veredito": "Lavadora WAP 127 V: R$ 919,90 em outros meios. Vendedor: 2Eletro.",
       "capa": "assets/capas/lavadora-wap-wl4000.jpg",
-      "capa_alt": "Capa do card de Lavadora WAP WL 4000 127 V com o preço de R$ 951,90",
+      "capa_alt": "Capa do card de Lavadora WAP WL 4000 127 V com o preço de R$ 919,90",
       "preco": {
-        "cartao": 951.9,
-        "pix": 828.15,
+        "cartao": 919.9,
+        "pix": 800.31,
         "parcelas": null,
         "de": null,
-        "desconto_pct": null,
+        "desconto_pct": 59,
         "moeda": "BRL",
         "fonte": "anuncio",
-        "price_checked_at": "2026-12-01T10:56:00-03:00",
-        "conferido_em": "2026-12-01T10:56:00-03:00"
+        "price_checked_at": "2026-12-01T18:57:00-03:00",
+        "conferido_em": "2026-12-01T18:57:00-03:00"
       },
       "disponibilidade": "InStock",
       "postado_em": "2026-12-01T10:56:00-03:00",
-      "atualizado_em": "2026-12-01T10:56:00-03:00",
+      "atualizado_em": "2026-12-01T18:57:00-03:00",
       "videos": {},
       "duracao_video_s": null,
       "link_afiliado": "https://meli.la/2mzKPYJ",
@@ -204,17 +204,21 @@
         "1.950 PSI",
         "420 L/h",
         "mangueira 4 m",
-        "R$ 951,90 em outros meios (R$ 828,15 no Pix)"
+        "R$ 919,90 em outros meios (R$ 800,31 no Pix)"
       ],
       "historico_preco": [
         {
           "em": "2026-12-01T10:56:00-03:00",
           "cartao": 951.9
+        },
+        {
+          "em": "2026-12-01T18:57:00-03:00",
+          "cartao": 919.9
         }
       ],
       "conferido_por": "Dev Fullstack",
       "capa_tem_preco": true,
-      "capa_preco": 951.9,
+      "capa_preco": 919.9,
       "avaliacao": {
         "nota": 4.9,
         "opinioes": 2196
