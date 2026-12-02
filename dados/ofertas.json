@@ -202,7 +202,9 @@
       "disponibilidade": "InStock",
       "postado_em": "2026-12-02T00:21:00-03:00",
       "atualizado_em": "2026-12-02T00:21:00-03:00",
-      "videos": {},
+      "videos": {
+        "youtube": "https://youtube.com/shorts/x8jGbG_cYVg"
+      },
       "duracao_video_s": null,
       "link_afiliado": "https://meli.la/29M9Yp2",
       "ficha": [
