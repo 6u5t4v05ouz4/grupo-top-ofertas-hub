@@ -1,8 +1,65 @@
 {
   "schema_version": 1,
-  "referencia": "2026-12-02T00:54:00-03:00",
-  "atualizado_em": "2026-12-02T00:54:00-03:00",
+  "referencia": "2026-12-02T01:06:00-03:00",
+  "atualizado_em": "2026-12-02T01:06:00-03:00",
   "ofertas": [
+    {
+      "slug": "kit-216-tkf216",
+      "publish": true,
+      "item_id": "MLB58515071",
+      "titulo": "Kit 216 peças The Black Tools TKF216 com maleta",
+      "titulo_curto": "Kit 216 peças The Black Tools TKF216 com maleta",
+      "categoria": {
+        "slug": "ferramentas",
+        "rotulo": "Ferramentas"
+      },
+      "marca": "The Black Tools",
+      "veredito": "Kit de 216 peças com catracas de 1/2\", 3/8\" e 1/4\", soquetes, chaves e bits em maleta, nota 4,7 em mais de 1.900 avaliações.",
+      "capa": "assets/capas/kit-216-tkf216.jpg",
+      "capa_alt": "Capa do card de Kit 216 peças The Black Tools TKF216 com maleta com o preço de R$ 479,90",
+      "preco": {
+        "cartao": 479.9,
+        "pix": null,
+        "parcelas": {
+          "quantidade": 9,
+          "valor": 53.32,
+          "sem_juros": true
+        },
+        "de": 879.9,
+        "desconto_pct": 45,
+        "moeda": "BRL",
+        "fonte": "anuncio",
+        "price_checked_at": "2026-12-02T01:06:00-03:00",
+        "conferido_em": "2026-12-02T01:06:00-03:00"
+      },
+      "disponibilidade": "InStock",
+      "postado_em": "2026-12-02T01:06:00-03:00",
+      "atualizado_em": "2026-12-02T01:06:00-03:00",
+      "videos": {},
+      "duracao_video_s": null,
+      "link_afiliado": "https://meli.la/1ekVSRt",
+      "ficha": [
+        "216 peças",
+        "catracas 1/2\", 3/8\" e 1/4\"",
+        "soquetes, chaves e bits",
+        "maleta rígida",
+        "Preto (variante única)"
+      ],
+      "historico_preco": [
+        {
+          "em": "2026-12-02T01:06:00-03:00",
+          "cartao": 479.9
+        }
+      ],
+      "conferido_por": "Dev Fullstack",
+      "capa_tem_preco": true,
+      "capa_preco": 479.9,
+      "avaliacao": {
+        "nota": 4.7,
+        "opinioes": 1940
+      },
+      "vendedor": "Loja oficial The Black Tools"
+    },
     {
       "slug": "esmerilhadeira-bta780d",
       "publish": true,
