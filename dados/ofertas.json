@@ -1,8 +1,333 @@
 {
   "schema_version": 1,
-  "referencia": "2026-12-01T10:56:00-03:00",
-  "atualizado_em": "2026-12-01T10:56:00-03:00",
+  "referencia": "2026-12-02T00:21:00-03:00",
+  "atualizado_em": "2026-12-02T00:21:00-03:00",
   "ofertas": [
+    {
+      "slug": "chave-impacto-tb-21v-1-2",
+      "publish": true,
+      "item_id": "MLB28530314",
+      "titulo": "Chave de Impacto The Black Tools 21V 1/2\" TB-21I",
+      "titulo_curto": "Chave de Impacto The Black Tools 21V 1/2\"",
+      "categoria": {
+        "slug": "ferramentas",
+        "rotulo": "Ferramentas"
+      },
+      "marca": "The Black Tools",
+      "veredito": "Chave de impacto 21 V com bateria 4 Ah, 2.400 rpm e maleta, nota 4,8 em mais de 22 mil avaliações.",
+      "capa": "assets/capas/chave-impacto-tb-21v-1-2.jpg",
+      "capa_alt": "Capa do card de Chave de Impacto The Black Tools 21V 1/2\" com o preço de R$ 253,00",
+      "preco": {
+        "cartao": 253.0,
+        "pix": null,
+        "parcelas": {
+          "valor": 42.17,
+          "sem_juros": true,
+          "quantidade": 6
+        },
+        "de": 513.39,
+        "desconto_pct": 50,
+        "moeda": "BRL",
+        "fonte": "anuncio",
+        "price_checked_at": "2026-12-02T00:20:00-03:00",
+        "conferido_em": "2026-12-02T00:20:00-03:00"
+      },
+      "disponibilidade": "InStock",
+      "postado_em": "2026-12-02T00:21:00-03:00",
+      "atualizado_em": "2026-12-02T00:21:00-03:00",
+      "videos": {},
+      "duracao_video_s": null,
+      "link_afiliado": "https://meli.la/1mFQnrR",
+      "ficha": [
+        "21 V · bateria 4 Ah",
+        "2400 rpm",
+        "encaixe 1/2\"",
+        "soquetes 17/19/21/22 mm",
+        "maleta de transporte"
+      ],
+      "historico_preco": [
+        {
+          "em": "2026-12-02T00:20:00-03:00",
+          "cartao": 253.0
+        }
+      ],
+      "conferido_por": "Dev Fullstack",
+      "capa_tem_preco": true,
+      "capa_preco": 253.0,
+      "avaliacao": {
+        "nota": 4.8,
+        "opinioes": 22346
+      },
+      "vendedor": "Loja oficial The Black Tools"
+    },
+    {
+      "slug": "solda-tb-ilm130-130a",
+      "publish": true,
+      "item_id": "MLB61379836",
+      "titulo": "Máquina de Solda The Black Tools ILM130 130A 3 em 1 220 V",
+      "titulo_curto": "Máquina de Solda The Black Tools ILM130 130A 3 em 1",
+      "categoria": {
+        "slug": "ferramentas",
+        "rotulo": "Ferramentas"
+      },
+      "marca": "The Black Tools",
+      "veredito": "Solda 3 em 1 (MIG sem gás, TIG Lift e MMA) de 130 A em 220 V, nota 4,9 em mais de mil avaliações.",
+      "capa": "assets/capas/solda-tb-ilm130-130a.jpg",
+      "capa_alt": "Capa do card de Máquina de Solda The Black Tools ILM130 130A 3 em 1 com o preço de R$ 476,90",
+      "preco": {
+        "cartao": 476.9,
+        "pix": 453.05,
+        "parcelas": {
+          "valor": 52.99,
+          "sem_juros": true,
+          "quantidade": 9
+        },
+        "de": 849.0,
+        "desconto_pct": 43,
+        "moeda": "BRL",
+        "fonte": "anuncio",
+        "price_checked_at": "2026-12-02T00:20:00-03:00",
+        "conferido_em": "2026-12-02T00:20:00-03:00"
+      },
+      "disponibilidade": "InStock",
+      "postado_em": "2026-12-02T00:21:00-03:00",
+      "atualizado_em": "2026-12-02T00:21:00-03:00",
+      "videos": {},
+      "duracao_video_s": null,
+      "link_afiliado": "https://meli.la/29M9Yp2",
+      "ficha": [
+        "220 V",
+        "130 A",
+        "MIG sem gás / TIG Lift / MMA",
+        "arame 0,8–1 mm",
+        "tela digital"
+      ],
+      "historico_preco": [
+        {
+          "em": "2026-12-02T00:20:00-03:00",
+          "cartao": 476.9
+        }
+      ],
+      "conferido_por": "Dev Fullstack",
+      "capa_tem_preco": true,
+      "capa_preco": 476.9,
+      "avaliacao": {
+        "nota": 4.9,
+        "opinioes": 1147
+      },
+      "vendedor": "Loja oficial The Black Tools"
+    },
+    {
+      "slug": "lavadora-wap-wl2610",
+      "publish": true,
+      "item_id": "MLB35789699",
+      "titulo": "Lavadora WAP Ousada WL 2610 1500 W 220 V",
+      "titulo_curto": "Lavadora WAP Ousada WL 2610 1500 W",
+      "categoria": {
+        "slug": "ferramentas",
+        "rotulo": "Ferramentas"
+      },
+      "marca": "WAP",
+      "veredito": "Lavadora WAP 220 V de 1.500 W e 1.750 PSI, nota 4,9 em mais de 3 mil avaliações.",
+      "capa": "assets/capas/lavadora-wap-wl2610.jpg",
+      "capa_alt": "Capa do card de Lavadora WAP Ousada WL 2610 1500 W com o preço de R$ 489,90",
+      "preco": {
+        "cartao": 489.9,
+        "pix": null,
+        "parcelas": null,
+        "de": 799.0,
+        "desconto_pct": 38,
+        "moeda": "BRL",
+        "fonte": "anuncio",
+        "price_checked_at": "2026-12-02T00:21:00-03:00",
+        "conferido_em": "2026-12-02T00:21:00-03:00"
+      },
+      "disponibilidade": "InStock",
+      "postado_em": "2026-12-02T00:21:00-03:00",
+      "atualizado_em": "2026-12-02T00:21:00-03:00",
+      "videos": {},
+      "duracao_video_s": null,
+      "link_afiliado": "https://meli.la/2taRevP",
+      "ficha": [
+        "220 V",
+        "1500 W",
+        "1.750 PSI",
+        "mangueira 3 m",
+        "bomba em aço"
+      ],
+      "historico_preco": [
+        {
+          "em": "2026-12-02T00:21:00-03:00",
+          "cartao": 489.9
+        }
+      ],
+      "conferido_por": "Dev Fullstack",
+      "capa_tem_preco": true,
+      "capa_preco": 489.9,
+      "avaliacao": {
+        "nota": 4.9,
+        "opinioes": 3161
+      },
+      "vendedor": "TUDOMIXELETRONIX"
+    },
+    {
+      "slug": "pistola-pintura-tpp150",
+      "publish": true,
+      "item_id": "MLB55898949",
+      "titulo": "Pistola de Pintura HVLP The Black Tools TPP150 600 W 220 V",
+      "titulo_curto": "Pistola de Pintura HVLP The Black Tools TPP150 600 W",
+      "categoria": {
+        "slug": "ferramentas",
+        "rotulo": "Ferramentas"
+      },
+      "marca": "The Black Tools",
+      "veredito": "Pistola HVLP 600 W com 5 bicos e tanque de 1,25 L, nota 4,8 em mais de 6 mil avaliações.",
+      "capa": "assets/capas/pistola-pintura-tpp150.jpg",
+      "capa_alt": "Capa do card de Pistola de Pintura HVLP The Black Tools TPP150 600 W com o preço de R$ 188,90",
+      "preco": {
+        "cartao": 188.9,
+        "pix": null,
+        "parcelas": null,
+        "de": 299.9,
+        "desconto_pct": 37,
+        "moeda": "BRL",
+        "fonte": "anuncio",
+        "price_checked_at": "2026-12-02T00:20:00-03:00",
+        "conferido_em": "2026-12-02T00:20:00-03:00"
+      },
+      "disponibilidade": "InStock",
+      "postado_em": "2026-12-02T00:21:00-03:00",
+      "atualizado_em": "2026-12-02T00:21:00-03:00",
+      "videos": {},
+      "duracao_video_s": null,
+      "link_afiliado": "https://meli.la/1mmxgBF",
+      "ficha": [
+        "220 V",
+        "600 W",
+        "HVLP",
+        "tanque 1,25 L",
+        "5 bicos"
+      ],
+      "historico_preco": [
+        {
+          "em": "2026-12-02T00:20:00-03:00",
+          "cartao": 188.9
+        }
+      ],
+      "conferido_por": "Dev Fullstack",
+      "capa_tem_preco": true,
+      "capa_preco": 188.9,
+      "avaliacao": {
+        "nota": 4.8,
+        "opinioes": 6680
+      },
+      "vendedor": "Loja oficial Ismafer Ferramentas"
+    },
+    {
+      "slug": "kit-46-pecas-quicko",
+      "publish": true,
+      "item_id": "MLB79915624",
+      "titulo": "Kit 46 peças Quicko com catraca e soquetes",
+      "titulo_curto": "Kit 46 peças Quicko com catraca e soquetes",
+      "categoria": {
+        "slug": "ferramentas",
+        "rotulo": "Ferramentas"
+      },
+      "marca": "Quicko",
+      "veredito": "Kit de 46 peças com catraca, soquetes e chaves Allen/Torx/Phillips em maleta, nota 4,6 em mais de 19 mil avaliações.",
+      "capa": "assets/capas/kit-46-pecas-quicko.jpg",
+      "capa_alt": "Capa do card de Kit 46 peças Quicko com catraca e soquetes com o preço de R$ 32,99",
+      "preco": {
+        "cartao": 32.99,
+        "pix": null,
+        "parcelas": null,
+        "de": 54.9,
+        "desconto_pct": 39,
+        "moeda": "BRL",
+        "fonte": "anuncio",
+        "price_checked_at": "2026-12-02T00:20:00-03:00",
+        "conferido_em": "2026-12-02T00:20:00-03:00"
+      },
+      "disponibilidade": "InStock",
+      "postado_em": "2026-12-02T00:21:00-03:00",
+      "atualizado_em": "2026-12-02T00:21:00-03:00",
+      "videos": {},
+      "duracao_video_s": null,
+      "link_afiliado": "https://meli.la/22SdWMJ",
+      "ficha": [
+        "46 peças",
+        "catraca + soquetes",
+        "Allen / Torx / Phillips",
+        "aço cromado",
+        "maleta"
+      ],
+      "historico_preco": [
+        {
+          "em": "2026-12-02T00:20:00-03:00",
+          "cartao": 32.99
+        }
+      ],
+      "conferido_por": "Dev Fullstack",
+      "capa_tem_preco": true,
+      "capa_preco": 32.99,
+      "avaliacao": {
+        "nota": 4.6,
+        "opinioes": 19413
+      },
+      "vendedor": "Loja oficial TDX"
+    },
+    {
+      "slug": "assentador-ttm21b",
+      "publish": true,
+      "item_id": "MLB41375008",
+      "titulo": "Máquina de assentar porcelanato TTM21B The Black Tools 21V",
+      "titulo_curto": "Máquina de assentar porcelanato TTM21B 21V",
+      "categoria": {
+        "slug": "ferramentas",
+        "rotulo": "Ferramentas"
+      },
+      "marca": "The Black Tools",
+      "veredito": "Assentador de porcelanato a bateria 21 V com ventosa para até 50 kg, nota 4,8 em mais de 1.400 avaliações.",
+      "capa": "assets/capas/assentador-ttm21b.jpg",
+      "capa_alt": "Capa do card de Máquina de assentar porcelanato TTM21B 21V com o preço de R$ 266,99",
+      "preco": {
+        "cartao": 266.99,
+        "pix": null,
+        "parcelas": null,
+        "de": 499.9,
+        "desconto_pct": 46,
+        "moeda": "BRL",
+        "fonte": "anuncio",
+        "price_checked_at": "2026-12-02T00:20:00-03:00",
+        "conferido_em": "2026-12-02T00:20:00-03:00"
+      },
+      "disponibilidade": "InStock",
+      "postado_em": "2026-12-02T00:21:00-03:00",
+      "atualizado_em": "2026-12-02T00:21:00-03:00",
+      "videos": {},
+      "duracao_video_s": null,
+      "link_afiliado": "https://meli.la/1b9yyDD",
+      "ficha": [
+        "ventosa até 50 kg",
+        "21 V a bateria",
+        "assentamento de porcelanato",
+        "The Black Tools TTM21B"
+      ],
+      "historico_preco": [
+        {
+          "em": "2026-12-02T00:20:00-03:00",
+          "cartao": 266.99
+        }
+      ],
+      "conferido_por": "Dev Fullstack",
+      "capa_tem_preco": true,
+      "capa_preco": 266.99,
+      "avaliacao": {
+        "nota": 4.8,
+        "opinioes": 1496
+      },
+      "vendedor": "Loja oficial Ismafer Ferramentas"
+    },
     {
       "slug": "serra-circular-makita-hs7010",
       "publish": true,
