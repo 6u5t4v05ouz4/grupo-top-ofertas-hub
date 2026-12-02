@@ -1,8 +1,61 @@
 {
   "schema_version": 1,
-  "referencia": "2026-12-02T00:21:00-03:00",
-  "atualizado_em": "2026-12-02T00:21:00-03:00",
+  "referencia": "2026-12-02T00:54:00-03:00",
+  "atualizado_em": "2026-12-02T00:54:00-03:00",
   "ofertas": [
+    {
+      "slug": "esmerilhadeira-bta780d",
+      "publish": true,
+      "item_id": "MLB45645912",
+      "titulo": "Esmerilhadeira The Black Tools BTA780D 750 W com maleta e 3 discos 220 V",
+      "titulo_curto": "Esmerilhadeira The Black Tools BTA780D 750 W com maleta e 3 discos",
+      "categoria": {
+        "slug": "ferramentas",
+        "rotulo": "Ferramentas"
+      },
+      "marca": "The Black Tools",
+      "veredito": "Esmerilhadeira 750 W de 115 mm com 11.000 rpm, maleta rígida e 3 discos, nota 4,8 em mais de 4 mil avaliações.",
+      "capa": "assets/capas/esmerilhadeira-bta780d.jpg",
+      "capa_alt": "Capa do card de Esmerilhadeira The Black Tools BTA780D 750 W com maleta e 3 discos com o preço de R$ 149,90",
+      "preco": {
+        "cartao": 149.9,
+        "pix": null,
+        "parcelas": null,
+        "de": 261.39,
+        "desconto_pct": 42,
+        "moeda": "BRL",
+        "fonte": "anuncio",
+        "price_checked_at": "2026-12-02T00:54:00-03:00",
+        "conferido_em": "2026-12-02T00:54:00-03:00"
+      },
+      "disponibilidade": "InStock",
+      "postado_em": "2026-12-02T00:54:00-03:00",
+      "atualizado_em": "2026-12-02T00:54:00-03:00",
+      "videos": {},
+      "duracao_video_s": null,
+      "link_afiliado": "https://meli.la/1Rt2MBo",
+      "ficha": [
+        "220 V",
+        "750 W",
+        "115 mm (4.1/2\")",
+        "11.000 rpm",
+        "maleta + 3 discos"
+      ],
+      "historico_preco": [
+        {
+          "em": "2026-12-02T00:54:00-03:00",
+          "cartao": 149.9
+        }
+      ],
+      "conferido_por": "Dev Fullstack",
+      "capa_tem_preco": true,
+      "capa_preco": 149.9,
+      "avaliacao": {
+        "nota": 4.8,
+        "opinioes": 4371
+      },
+      "vendedor": "Loja oficial The Black Tools"
+    },
     {
       "slug": "chave-impacto-tb-21v-1-2",
       "publish": true,
