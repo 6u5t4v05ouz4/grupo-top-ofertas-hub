@@ -18,19 +18,19 @@
       "capa": "assets/capas/kit-216-tkf216.jpg",
       "capa_alt": "Capa do card de Kit 216 peças The Black Tools TKF216 com maleta com o preço de R$ 479,90",
       "preco": {
-        "cartao": 479.9,
+        "cartao": 689.9,
         "pix": null,
         "parcelas": {
-          "quantidade": 9,
-          "valor": 53.32,
+          "quantidade": 10,
+          "valor": 68.99,
           "sem_juros": true
         },
-        "de": 879.9,
-        "desconto_pct": 45,
+        "de": 899.9,
+        "desconto_pct": null,
         "moeda": "BRL",
         "fonte": "anuncio",
-        "price_checked_at": "2026-12-02T01:06:00-03:00",
-        "conferido_em": "2026-12-02T01:06:00-03:00"
+        "price_checked_at": "2026-12-02T18:40:00-03:00",
+        "conferido_em": "2026-12-02T18:40:00-03:00"
       },
       "disponibilidade": "InStock",
       "postado_em": "2026-12-02T01:06:00-03:00",
@@ -49,9 +49,14 @@
         {
           "em": "2026-12-02T01:06:00-03:00",
           "cartao": 479.9
+        },
+        {
+          "em": "2026-12-02T18:40:00-03:00",
+          "cartao": 689.9,
+          "status": "conferencia_diaria"
         }
       ],
-      "conferido_por": "Dev Fullstack",
+      "conferido_por": "ML Scout",
       "capa_tem_preco": true,
       "capa_preco": 479.9,
       "avaliacao": {
@@ -82,8 +87,8 @@
         "desconto_pct": 42,
         "moeda": "BRL",
         "fonte": "anuncio",
-        "price_checked_at": "2026-12-02T00:54:00-03:00",
-        "conferido_em": "2026-12-02T00:54:00-03:00"
+        "price_checked_at": "2026-12-02T18:40:00-03:00",
+        "conferido_em": "2026-12-02T18:40:00-03:00"
       },
       "disponibilidade": "InStock",
       "postado_em": "2026-12-02T00:54:00-03:00",
@@ -102,9 +107,14 @@
         {
           "em": "2026-12-02T00:54:00-03:00",
           "cartao": 149.9
+        },
+        {
+          "em": "2026-12-02T18:40:00-03:00",
+          "cartao": 149.9,
+          "status": "conferencia_diaria"
         }
       ],
-      "conferido_por": "Dev Fullstack",
+      "conferido_por": "ML Scout",
       "capa_tem_preco": true,
       "capa_preco": 149.9,
       "avaliacao": {
@@ -129,18 +139,18 @@
       "capa_alt": "Capa do card de Chave de Impacto The Black Tools 21V 1/2\" com o preço de R$ 253,00",
       "preco": {
         "cartao": 253.0,
-        "pix": null,
+        "pix": 240.35,
         "parcelas": {
+          "quantidade": 6,
           "valor": 42.17,
-          "sem_juros": true,
-          "quantidade": 6
+          "sem_juros": true
         },
         "de": 513.39,
-        "desconto_pct": 50,
+        "desconto_pct": 53,
         "moeda": "BRL",
         "fonte": "anuncio",
-        "price_checked_at": "2026-12-02T00:20:00-03:00",
-        "conferido_em": "2026-12-02T00:20:00-03:00"
+        "price_checked_at": "2026-12-02T18:40:00-03:00",
+        "conferido_em": "2026-12-02T18:40:00-03:00"
       },
       "disponibilidade": "InStock",
       "postado_em": "2026-12-02T00:21:00-03:00",
@@ -159,9 +169,14 @@
         {
           "em": "2026-12-02T00:20:00-03:00",
           "cartao": 253.0
+        },
+        {
+          "em": "2026-12-02T18:40:00-03:00",
+          "cartao": 253.0,
+          "status": "conferencia_diaria"
         }
       ],
-      "conferido_por": "Dev Fullstack",
+      "conferido_por": "ML Scout",
       "capa_tem_preco": true,
       "capa_preco": 253.0,
       "avaliacao": {
@@ -188,16 +203,16 @@
         "cartao": 476.9,
         "pix": 453.05,
         "parcelas": {
+          "quantidade": 9,
           "valor": 52.99,
-          "sem_juros": true,
-          "quantidade": 9
+          "sem_juros": true
         },
         "de": 849.0,
-        "desconto_pct": 43,
+        "desconto_pct": 46,
         "moeda": "BRL",
         "fonte": "anuncio",
-        "price_checked_at": "2026-12-02T00:20:00-03:00",
-        "conferido_em": "2026-12-02T00:20:00-03:00"
+        "price_checked_at": "2026-12-02T18:40:00-03:00",
+        "conferido_em": "2026-12-02T18:40:00-03:00"
       },
       "disponibilidade": "InStock",
       "postado_em": "2026-12-02T00:21:00-03:00",
@@ -218,9 +233,14 @@
         {
           "em": "2026-12-02T00:20:00-03:00",
           "cartao": 476.9
+        },
+        {
+          "em": "2026-12-02T18:40:00-03:00",
+          "cartao": 476.9,
+          "status": "conferencia_diaria"
         }
       ],
-      "conferido_por": "Dev Fullstack",
+      "conferido_por": "ML Scout",
       "capa_tem_preco": true,
       "capa_preco": 476.9,
       "avaliacao": {
@@ -245,14 +265,14 @@
       "capa_alt": "Capa do card de Lavadora WAP Ousada WL 2610 1500 W com o preço de R$ 489,90",
       "preco": {
         "cartao": 489.9,
-        "pix": null,
+        "pix": 465.4,
         "parcelas": null,
         "de": 799.0,
-        "desconto_pct": 38,
+        "desconto_pct": 41,
         "moeda": "BRL",
         "fonte": "anuncio",
-        "price_checked_at": "2026-12-02T00:21:00-03:00",
-        "conferido_em": "2026-12-02T00:21:00-03:00"
+        "price_checked_at": "2026-12-02T18:40:00-03:00",
+        "conferido_em": "2026-12-02T18:40:00-03:00"
       },
       "disponibilidade": "InStock",
       "postado_em": "2026-12-02T00:21:00-03:00",
@@ -273,9 +293,14 @@
         {
           "em": "2026-12-02T00:21:00-03:00",
           "cartao": 489.9
+        },
+        {
+          "em": "2026-12-02T18:40:00-03:00",
+          "cartao": 489.9,
+          "status": "conferencia_diaria"
         }
       ],
-      "conferido_por": "Dev Fullstack",
+      "conferido_por": "ML Scout",
       "capa_tem_preco": true,
       "capa_preco": 489.9,
       "avaliacao": {
@@ -306,8 +331,8 @@
         "desconto_pct": 37,
         "moeda": "BRL",
         "fonte": "anuncio",
-        "price_checked_at": "2026-12-02T00:20:00-03:00",
-        "conferido_em": "2026-12-02T00:20:00-03:00"
+        "price_checked_at": "2026-12-02T18:40:00-03:00",
+        "conferido_em": "2026-12-02T18:40:00-03:00"
       },
       "disponibilidade": "InStock",
       "postado_em": "2026-12-02T00:21:00-03:00",
@@ -326,9 +351,14 @@
         {
           "em": "2026-12-02T00:20:00-03:00",
           "cartao": 188.9
+        },
+        {
+          "em": "2026-12-02T18:40:00-03:00",
+          "cartao": 188.9,
+          "status": "conferencia_diaria"
         }
       ],
-      "conferido_por": "Dev Fullstack",
+      "conferido_por": "ML Scout",
       "capa_tem_preco": true,
       "capa_preco": 188.9,
       "avaliacao": {
@@ -359,8 +389,8 @@
         "desconto_pct": 39,
         "moeda": "BRL",
         "fonte": "anuncio",
-        "price_checked_at": "2026-12-02T00:20:00-03:00",
-        "conferido_em": "2026-12-02T00:20:00-03:00"
+        "price_checked_at": "2026-12-02T18:40:00-03:00",
+        "conferido_em": "2026-12-02T18:40:00-03:00"
       },
       "disponibilidade": "InStock",
       "postado_em": "2026-12-02T00:21:00-03:00",
@@ -379,9 +409,14 @@
         {
           "em": "2026-12-02T00:20:00-03:00",
           "cartao": 32.99
+        },
+        {
+          "em": "2026-12-02T18:40:00-03:00",
+          "cartao": 32.99,
+          "status": "conferencia_diaria"
         }
       ],
-      "conferido_por": "Dev Fullstack",
+      "conferido_por": "ML Scout",
       "capa_tem_preco": true,
       "capa_preco": 32.99,
       "avaliacao": {
@@ -412,8 +447,8 @@
         "desconto_pct": 46,
         "moeda": "BRL",
         "fonte": "anuncio",
-        "price_checked_at": "2026-12-02T00:20:00-03:00",
-        "conferido_em": "2026-12-02T00:20:00-03:00"
+        "price_checked_at": "2026-12-02T18:40:00-03:00",
+        "conferido_em": "2026-12-02T18:40:00-03:00"
       },
       "disponibilidade": "InStock",
       "postado_em": "2026-12-02T00:21:00-03:00",
@@ -431,9 +466,14 @@
         {
           "em": "2026-12-02T00:20:00-03:00",
           "cartao": 266.99
+        },
+        {
+          "em": "2026-12-02T18:40:00-03:00",
+          "cartao": 266.99,
+          "status": "conferencia_diaria"
         }
       ],
-      "conferido_por": "Dev Fullstack",
+      "conferido_por": "ML Scout",
       "capa_tem_preco": true,
       "capa_preco": 266.99,
       "avaliacao": {
@@ -458,14 +498,14 @@
       "capa_alt": "Capa do card de Serra Circular Makita HS7010 1600W com o preço de R$ 599,00",
       "preco": {
         "cartao": 599.0,
-        "pix": 551.08,
+        "pix": 569.05,
         "parcelas": null,
         "de": 822.12,
-        "desconto_pct": 27,
+        "desconto_pct": 30,
         "moeda": "BRL",
         "fonte": "anuncio",
-        "price_checked_at": "2026-12-01T10:56:00-03:00",
-        "conferido_em": "2026-12-01T10:56:00-03:00"
+        "price_checked_at": "2026-12-02T18:40:00-03:00",
+        "conferido_em": "2026-12-02T18:40:00-03:00"
       },
       "disponibilidade": "InStock",
       "postado_em": "2026-12-01T10:56:00-03:00",
@@ -484,9 +524,14 @@
         {
           "em": "2026-12-01T10:56:00-03:00",
           "cartao": 599.0
+        },
+        {
+          "em": "2026-12-02T18:40:00-03:00",
+          "cartao": 599.0,
+          "status": "conferencia_diaria"
         }
       ],
-      "conferido_por": "Dev Fullstack",
+      "conferido_por": "ML Scout",
       "capa_tem_preco": true,
       "capa_preco": 599.0,
       "avaliacao": {
@@ -511,14 +556,14 @@
       "capa_alt": "Capa do card de Máquina de Solda DESOON 3 em 1 120A 220 V com o preço de R$ 439,00",
       "preco": {
         "cartao": 439.0,
-        "pix": 381.93,
+        "pix": 417.05,
         "parcelas": null,
         "de": 509.0,
-        "desconto_pct": 14,
+        "desconto_pct": 18,
         "moeda": "BRL",
         "fonte": "anuncio",
-        "price_checked_at": "2026-12-01T10:56:00-03:00",
-        "conferido_em": "2026-12-01T10:56:00-03:00"
+        "price_checked_at": "2026-12-02T18:40:00-03:00",
+        "conferido_em": "2026-12-02T18:40:00-03:00"
       },
       "disponibilidade": "InStock",
       "postado_em": "2026-12-01T10:56:00-03:00",
@@ -538,9 +583,14 @@
         {
           "em": "2026-12-01T10:56:00-03:00",
           "cartao": 439.0
+        },
+        {
+          "em": "2026-12-02T18:40:00-03:00",
+          "cartao": 439.0,
+          "status": "conferencia_diaria"
         }
       ],
-      "conferido_por": "Dev Fullstack",
+      "conferido_por": "ML Scout",
       "capa_tem_preco": true,
       "capa_preco": 439.0,
       "avaliacao": {
