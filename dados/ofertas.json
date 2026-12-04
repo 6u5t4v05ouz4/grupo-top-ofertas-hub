@@ -1,8 +1,326 @@
 {
   "schema_version": 1,
-  "referencia": "2026-12-02T01:06:00-03:00",
-  "atualizado_em": "2026-12-02T01:06:00-03:00",
+  "referencia": "2026-12-04T04:52:00-03:00",
+  "atualizado_em": "2026-12-04T04:52:00-03:00",
   "ofertas": [
+ {
+  "slug": "kit-122-tbnt13",
+  "publish": true,
+  "item_id": "MLB74952764",
+  "titulo": "Kit 122 peças The Black Tools TBNT13 com maleta",
+  "titulo_curto": "Kit 122 peças The Black Tools TBNT13 com maleta",
+  "categoria": {
+   "slug": "ferramentas",
+   "rotulo": "Ferramentas"
+  },
+  "marca": "The Black Tools",
+  "veredito": "Kit de 122 peças com maleta rígida, martelo, alicate, trena 3 m, bits e soquetes, nota 4,9 em 599 avaliações.",
+  "capa": "assets/capas/kit-122-tbnt13.jpg",
+  "capa_alt": "Capa do card de Kit 122 peças The Black Tools TBNT13 com maleta com o preço de R$ 74,00",
+  "preco": {
+   "cartao": 74.0,
+   "pix": null,
+   "parcelas": null,
+   "de": 169.9,
+   "desconto_pct": 56,
+   "moeda": "BRL",
+   "fonte": "anuncio",
+   "price_checked_at": "2026-12-04T04:52:00-03:00",
+   "conferido_em": "2026-12-04T04:52:00-03:00"
+  },
+  "disponibilidade": "InStock",
+  "postado_em": "2026-12-04T04:52:00-03:00",
+  "atualizado_em": "2026-12-04T04:52:00-03:00",
+  "videos": {},
+  "duracao_video_s": null,
+  "link_afiliado": "https://meli.la/1pfYXsD",
+  "ficha": [
+   "122 peças",
+   "martelo, alicate e trena 3 m",
+   "30 bits + porta-bits",
+   "9 soquetes de encaixe",
+   "maleta rígida"
+  ],
+  "historico_preco": [
+   {
+    "em": "2026-12-04T04:52:00-03:00",
+    "cartao": 74.0
+   }
+  ],
+  "conferido_por": "ML Scout",
+  "capa_tem_preco": true,
+  "capa_preco": 74.0,
+  "avaliacao": {
+   "nota": 4.9,
+   "opinioes": 599
+  },
+  "vendedor": "Loja oficial Ismafer Ferramentas"
+ },
+ {
+  "slug": "auxiliar-partida-compressor-midiafone",
+  "publish": true,
+  "item_id": "MLB74791422",
+  "titulo": "Auxiliar de partida com compressor MidiaFone 12 V 4 em 1",
+  "titulo_curto": "Auxiliar de partida + compressor MidiaFone 12 V 4 em 1",
+  "categoria": {
+   "slug": "ferramentas",
+   "rotulo": "Ferramentas"
+  },
+  "marca": "MidiaFone",
+  "veredito": "Auxiliar de partida 12 V com compressor de ar de 150 PSI, power bank e lanterna, nota 4,8 em 1.817 avaliações.",
+  "capa": "assets/capas/auxiliar-partida-compressor-midiafone.jpg",
+  "capa_alt": "Capa do card de Auxiliar de partida + compressor MidiaFone 12 V 4 em 1 com o preço de R$ 164,80",
+  "preco": {
+   "cartao": 164.8,
+   "pix": 148.32,
+   "parcelas": null,
+   "de": 380.0,
+   "desconto_pct": 57,
+   "moeda": "BRL",
+   "fonte": "anuncio",
+   "price_checked_at": "2026-12-04T04:52:00-03:00",
+   "conferido_em": "2026-12-04T04:52:00-03:00"
+  },
+  "disponibilidade": "InStock",
+  "postado_em": "2026-12-04T04:52:00-03:00",
+  "atualizado_em": "2026-12-04T04:52:00-03:00",
+  "videos": {},
+  "duracao_video_s": null,
+  "link_afiliado": "https://meli.la/2azk4hH",
+  "ficha": [
+   "12 V",
+   "600 A de partida (1.200 A de pico)",
+   "bateria 12.000 mAh",
+   "compressor digital 150 PSI",
+   "power bank USB e lanterna"
+  ],
+  "historico_preco": [
+   {
+    "em": "2026-12-04T04:52:00-03:00",
+    "cartao": 164.8
+   }
+  ],
+  "conferido_por": "ML Scout",
+  "capa_tem_preco": true,
+  "capa_preco": 164.8,
+  "avaliacao": {
+   "nota": 4.8,
+   "opinioes": 1817
+  },
+  "vendedor": "Loja oficial MidiaFone"
+ },
+ {
+  "slug": "esmerilhadeira-warshark-950w",
+  "publish": true,
+  "item_id": "MLB70130274",
+  "titulo": "Esmerilhadeira War Shark 950 W 220 V 115 mm com 6 velocidades",
+  "titulo_curto": "Esmerilhadeira War Shark 950 W 220 V 115 mm",
+  "categoria": {
+   "slug": "ferramentas",
+   "rotulo": "Ferramentas"
+  },
+  "marca": "War Shark",
+  "veredito": "Esmerilhadeira angular 950 W de 115 mm com 6 velocidades, nota 4,7 em 2.321 avaliações.",
+  "capa": "assets/capas/esmerilhadeira-warshark-950w.jpg",
+  "capa_alt": "Capa do card de Esmerilhadeira War Shark 950 W 220 V 115 mm com o preço de R$ 134,83",
+  "preco": {
+   "cartao": 134.83,
+   "pix": 128.09,
+   "parcelas": null,
+   "de": 300.0,
+   "desconto_pct": 55,
+   "moeda": "BRL",
+   "fonte": "anuncio",
+   "price_checked_at": "2026-12-04T04:52:00-03:00",
+   "conferido_em": "2026-12-04T04:52:00-03:00"
+  },
+  "disponibilidade": "InStock",
+  "postado_em": "2026-12-04T04:52:00-03:00",
+  "atualizado_em": "2026-12-04T04:52:00-03:00",
+  "videos": {},
+  "duracao_video_s": null,
+  "link_afiliado": "https://meli.la/132sHdr",
+  "ficha": [
+   "220 V",
+   "950 W",
+   "6 velocidades",
+   "disco 115 mm",
+   "até 11.000 rpm"
+  ],
+  "historico_preco": [
+   {
+    "em": "2026-12-04T04:52:00-03:00",
+    "cartao": 134.83
+   }
+  ],
+  "conferido_por": "ML Scout",
+  "capa_tem_preco": true,
+  "capa_preco": 134.83,
+  "avaliacao": {
+   "nota": 4.7,
+   "opinioes": 2321
+  },
+  "vendedor": "Loja oficial War Shark"
+ },
+ {
+  "slug": "parafusadeira-tb-21yx",
+  "publish": true,
+  "item_id": "MLB58927765",
+  "titulo": "Parafusadeira de impacto The Black Tools TB-21YX 21 V com 2 baterias e maleta",
+  "titulo_curto": "Parafusadeira The Black Tools TB-21YX 21 V 2 baterias",
+  "categoria": {
+   "slug": "ferramentas",
+   "rotulo": "Ferramentas"
+  },
+  "marca": "The Black Tools",
+  "veredito": "Parafusadeira de impacto brushless 21 V com duas baterias e maleta, nota 4,9 em 5.606 avaliações.",
+  "capa": "assets/capas/parafusadeira-tb-21yx.jpg",
+  "capa_alt": "Capa do card de Parafusadeira The Black Tools TB-21YX 21 V 2 baterias com o preço de R$ 199,90",
+  "preco": {
+   "cartao": 199.9,
+   "pix": null,
+   "parcelas": null,
+   "de": 319.9,
+   "desconto_pct": 38,
+   "moeda": "BRL",
+   "fonte": "anuncio",
+   "price_checked_at": "2026-12-04T04:52:00-03:00",
+   "conferido_em": "2026-12-04T04:52:00-03:00"
+  },
+  "disponibilidade": "InStock",
+  "postado_em": "2026-12-04T04:52:00-03:00",
+  "atualizado_em": "2026-12-04T04:52:00-03:00",
+  "videos": {},
+  "duracao_video_s": null,
+  "link_afiliado": "https://meli.la/1XkPEJU",
+  "ficha": [
+   "21 V",
+   "motor brushless, 35 Nm",
+   "2 baterias 2 Ah",
+   "mandril 10 mm, 1.400 rpm",
+   "maleta + 10 bits + 4 brocas"
+  ],
+  "historico_preco": [
+   {
+    "em": "2026-12-04T04:52:00-03:00",
+    "cartao": 199.9
+   }
+  ],
+  "conferido_por": "ML Scout",
+  "capa_tem_preco": true,
+  "capa_preco": 199.9,
+  "avaliacao": {
+   "nota": 4.9,
+   "opinioes": 5606
+  },
+  "vendedor": "Loja oficial Ismafer Ferramentas"
+ },
+ {
+  "slug": "kit-300-tmm300",
+  "publish": true,
+  "item_id": "MLB36803588",
+  "titulo": "Kit 300 peças The Black Tools TMM300 com brocas, bits e buchas",
+  "titulo_curto": "Kit 300 peças The Black Tools TMM300",
+  "categoria": {
+   "slug": "ferramentas",
+   "rotulo": "Ferramentas"
+  },
+  "marca": "The Black Tools",
+  "veredito": "Kit de 300 peças com brocas, bits e buchas em estojo organizador, nota 4,7 em 3.744 avaliações.",
+  "capa": "assets/capas/kit-300-tmm300.jpg",
+  "capa_alt": "Capa do card de Kit 300 peças The Black Tools TMM300 com o preço de R$ 49,90",
+  "preco": {
+   "cartao": 49.9,
+   "pix": null,
+   "parcelas": null,
+   "de": 59.9,
+   "desconto_pct": 17,
+   "moeda": "BRL",
+   "fonte": "anuncio",
+   "price_checked_at": "2026-12-04T04:52:00-03:00",
+   "conferido_em": "2026-12-04T04:52:00-03:00"
+  },
+  "disponibilidade": "InStock",
+  "postado_em": "2026-12-04T04:52:00-03:00",
+  "atualizado_em": "2026-12-04T04:52:00-03:00",
+  "videos": {},
+  "duracao_video_s": null,
+  "link_afiliado": "https://meli.la/1wHuYAh",
+  "ficha": [
+   "300 peças",
+   "brocas para metal, concreto e madeira",
+   "buchas de 4 a 10 mm",
+   "bits e adaptador",
+   "estojo organizador"
+  ],
+  "historico_preco": [
+   {
+    "em": "2026-12-04T04:52:00-03:00",
+    "cartao": 49.9
+   }
+  ],
+  "conferido_por": "ML Scout",
+  "capa_tem_preco": true,
+  "capa_preco": 49.9,
+  "avaliacao": {
+   "nota": 4.7,
+   "opinioes": 3744
+  },
+  "vendedor": "Loja oficial The Black Tools"
+ },
+ {
+  "slug": "lavadora-wap-ousada-plus-2200",
+  "publish": true,
+  "item_id": "MLB15345686",
+  "titulo": "Lavadora WAP Ousada Plus 2200 1500 W 127 V 1750 PSI",
+  "titulo_curto": "Lavadora WAP Ousada Plus 2200 127 V 1750 PSI",
+  "categoria": {
+   "slug": "ferramentas",
+   "rotulo": "Ferramentas"
+  },
+  "marca": "WAP",
+  "veredito": "Lavadora de alta pressão 127 V de 1.500 W e 1.750 PSI, nota 4,7 em 44.936 avaliações.",
+  "capa": "assets/capas/lavadora-wap-ousada-plus-2200.jpg",
+  "capa_alt": "Capa do card de Lavadora WAP Ousada Plus 2200 127 V 1750 PSI com o preço de R$ 479,90",
+  "preco": {
+   "cartao": 479.9,
+   "pix": 407.91,
+   "parcelas": null,
+   "de": 649.0,
+   "desconto_pct": 26,
+   "moeda": "BRL",
+   "fonte": "anuncio",
+   "price_checked_at": "2026-12-04T04:52:00-03:00",
+   "conferido_em": "2026-12-04T04:52:00-03:00"
+  },
+  "disponibilidade": "InStock",
+  "postado_em": "2026-12-04T04:52:00-03:00",
+  "atualizado_em": "2026-12-04T04:52:00-03:00",
+  "videos": {},
+  "duracao_video_s": null,
+  "link_afiliado": "https://meli.la/1xgr52D",
+  "ficha": [
+   "127 V",
+   "1500 W",
+   "1.750 PSI",
+   "mangueira de 3 m",
+   "pistola com baioneta e bico regulável"
+  ],
+  "historico_preco": [
+   {
+    "em": "2026-12-04T04:52:00-03:00",
+    "cartao": 479.9
+   }
+  ],
+  "conferido_por": "ML Scout",
+  "capa_tem_preco": true,
+  "capa_preco": 479.9,
+  "avaliacao": {
+   "nota": 4.7,
+   "opinioes": 44936
+  },
+  "vendedor": "Loja oficial 2Eletro"
+ },
     {
       "slug": "kit-216-tkf216",
       "publish": true,
@@ -34,7 +352,7 @@
       },
       "disponibilidade": "InStock",
       "postado_em": "2026-12-02T01:06:00-03:00",
-      "atualizado_em": "2026-12-02T01:06:00-03:00",
+      "atualizado_em": "2026-12-04T04:52:00-03:00",
       "videos": {},
       "duracao_video_s": null,
       "link_afiliado": "https://meli.la/1ekVSRt",
