@@ -10,6 +10,7 @@ Sem dependências: apenas a biblioteca padrão do Python 3.11+.
 
 from __future__ import annotations
 
+import hashlib
 import html
 import json
 import re
@@ -121,6 +122,19 @@ def hora(iso: str) -> str:
 
 def data_hora(iso: str) -> str:
     return f"{data(iso)} às {hora(iso)}"
+
+
+_HASH_ASSETS: dict[str, str] = {}
+
+
+def com_versao(caminho: str) -> str:
+    limpo = caminho.lstrip("/").split("?")[0]
+    arq = RAIZ / limpo
+    if not arq.is_file():
+        return caminho
+    if limpo not in _HASH_ASSETS:
+        _HASH_ASSETS[limpo] = hashlib.md5(arq.read_bytes()).hexdigest()[:8]
+    return f"{caminho.split('?')[0]}?v={_HASH_ASSETS[limpo]}"
 
 
 def rel(profundidade: int, caminho: str) -> str:
@@ -447,7 +461,7 @@ def head(titulo: str, descricao: str, rota: str, tema: str, capa: str | None = N
          jsonld_bloco: str = "", og_tipo: str = "website") -> str:
     profundidade = rota.count("/")
     css = "assets/css/vitrine.css" if tema == "vitrine" else "assets/css/arquivo.css"
-    og = url_absoluta(capa) if capa else url_absoluta("assets/img/logo-horizontal-1800x600.png")
+    og = url_absoluta(com_versao(capa)) if capa else url_absoluta("assets/img/logo-horizontal-1800x600.png")
     return f"""<!doctype html>
 <html lang="pt-BR">
 <head>
@@ -489,7 +503,7 @@ def usar_capa(oferta: dict) -> bool:
 
 def capa_bloco(oferta: dict, profundidade: int, classe: str, classe_vazia: str) -> str:
     if usar_capa(oferta):
-        return (f'<div class="{classe}"><img src="{rel(profundidade, oferta["capa"])}" '
+        return (f'<div class="{classe}"><img src="{rel(profundidade, com_versao(oferta["capa"]))}" '
                 f'alt="{esc(oferta["capa_alt"])}" width="720" height="1280" loading="lazy" /></div>')
     logo = rel(profundidade, "assets/img/avatar-master.svg")
     return (f'<div class="{classe} {classe_vazia}">'
@@ -610,7 +624,7 @@ def pagina_home(ofertas: list[dict], referencia: str) -> str:
 
     video_principal = destaque["videos"].get("youtube") or next(iter(destaque["videos"].values()), None)
     if usar_capa(destaque):
-        capa = rel(0, destaque["capa"])
+        capa = rel(0, com_versao(destaque["capa"]))
         capa_alt = destaque["capa_alt"]
         classe_video = "video"
     else:
@@ -967,7 +981,7 @@ def pagina_oferta(oferta: dict, ofertas: list[dict], referencia: str) -> str:
           </a>
         </li>""" for o in outras)
 
-    capa = oferta.get("capa") if usar_capa(oferta) else None
+    capa = com_versao(oferta["capa"]) if usar_capa(oferta) else None
     if capa:
         capa_html = (f'<img src="{rel(profundidade, capa)}" alt="{esc(oferta["capa_alt"])}" '
                      f'width="720" height="1280" />')
